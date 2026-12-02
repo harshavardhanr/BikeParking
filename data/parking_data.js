@@ -82,6 +82,15 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/3742145004",
+    "lat": 51.5309623,
+    "lng": -0.2153028,
+    "borough": "Brent",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "node/1198124689",
     "lat": 51.5270094,
     "lng": -0.1193573,
@@ -10673,33 +10682,6 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
-    "id": "node/13753611897",
-    "lat": 51.5359812,
-    "lng": -0.0266005,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 3,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656701",
-    "lat": 51.5379235,
-    "lng": -0.0212237,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656805",
-    "lat": 51.5208669,
-    "lng": -0.0774109,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "no"
-  },
-  {
     "id": "node/6019793707",
     "lat": 51.4644025,
     "lng": -0.160909,
@@ -11534,15 +11516,6 @@ const PARKING_DATA = [
     "id": "node/3742178426",
     "lat": 51.5313035,
     "lng": -0.1864013,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742182677",
-    "lat": 51.531803,
-    "lng": -0.182183,
     "borough": "Westminster",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
@@ -14108,6 +14081,42 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/13753611897",
+    "lat": 51.5359812,
+    "lng": -0.0266005,
+    "borough": "Tower Hamlets",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 3,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656701",
+    "lat": 51.5379235,
+    "lng": -0.0212237,
+    "borough": "Tower Hamlets",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656805",
+    "lat": 51.5208669,
+    "lng": -0.0774109,
+    "borough": "Tower Hamlets",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742182677",
+    "lat": 51.531803,
+    "lng": -0.182183,
+    "borough": "Westminster",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
     "id": "node/3742145000",
     "lat": 51.5279374,
     "lng": -0.2101735,
@@ -14115,15 +14124,6 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
     "fee": "yes"
-  },
-  {
-    "id": "node/3742145004",
-    "lat": 51.5309623,
-    "lng": -0.2153028,
-    "borough": "Brent",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
   },
   {
     "id": "way/477968027",
@@ -27322,6 +27322,15 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/14433640355",
+    "lat": 52.976914,
+    "lng": -1.3086545,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "way/42056455",
     "lat": 53.9659539,
     "lng": -1.0836946,
@@ -27651,8 +27660,8 @@ const PARKING_DATA = [
   },
   {
     "id": "way/495062815",
-    "lat": 50.8567451,
-    "lng": -2.1594926,
+    "lat": 50.8567542,
+    "lng": -2.1594814,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 5,
@@ -29735,7 +29744,10 @@ const PARKING_DATA = [
     "borough": "United Kingdom",
     "street": "Hereford Street (Zone C)",
     "capacity": 4,
-    "fee": "no"
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
   },
   {
     "id": "way/1288148529",
@@ -29930,7 +29942,10 @@ const PARKING_DATA = [
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 2,
-    "fee": "no"
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
   },
   {
     "id": "way/1302535776",
@@ -29974,7 +29989,7 @@ const PARKING_DATA = [
     "lng": -0.1277435,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
+    "capacity": 2,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -29986,7 +30001,7 @@ const PARKING_DATA = [
     "lng": -0.1269966,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
+    "capacity": 2,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -31654,5 +31669,14 @@ const PARKING_DATA = [
     "tags": {
       "covered": "no"
     }
+  },
+  {
+    "id": "way/1585518299",
+    "lat": 50.8359355,
+    "lng": -0.2051741,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
   }
 ];
