@@ -10,1416 +10,6 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
-    "id": "node/1570980421",
-    "lat": 51.5405481,
-    "lng": -0.2088258,
-    "borough": "Brent",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3740890127",
-    "lat": 51.5298413,
-    "lng": -0.2203923,
-    "borough": "Brent",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742117630",
-    "lat": 51.5293578,
-    "lng": -0.2166451,
-    "borough": "Brent",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3742145008",
-    "lat": 51.5329585,
-    "lng": -0.2059318,
-    "borough": "Brent",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3742145009",
-    "lat": 51.5334573,
-    "lng": -0.2062729,
-    "borough": "Brent",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3742182678",
-    "lat": 51.536362,
-    "lng": -0.1935466,
-    "borough": "Brent",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 2,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "way/1390661875",
-    "lat": 51.540402,
-    "lng": -0.2313628,
-    "borough": "Brent",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/1198124689",
-    "lat": 51.5270094,
-    "lng": -0.1193573,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/1198124690",
-    "lat": 51.5274054,
-    "lng": -0.1269465,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 16,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/1304809946",
-    "lat": 51.5195946,
-    "lng": -0.1226485,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/1700009647",
-    "lat": 51.5171329,
-    "lng": -0.1241094,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 11,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/1958800786",
-    "lat": 51.5163543,
-    "lng": -0.1148505,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/2344565974",
-    "lat": 51.5337909,
-    "lng": -0.142195,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/2472548909",
-    "lat": 51.5441936,
-    "lng": -0.1963635,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3012088859",
-    "lat": 51.5240717,
-    "lng": -0.1404191,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3527305245",
-    "lat": 51.519414,
-    "lng": -0.1363767,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3548899659",
-    "lat": 51.5196516,
-    "lng": -0.1343264,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831143371",
-    "lat": 51.5162578,
-    "lng": -0.1183033,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 13,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831143372",
-    "lat": 51.516904,
-    "lng": -0.1188849,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831143373",
-    "lat": 51.5171701,
-    "lng": -0.1175494,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831143374",
-    "lat": 51.5188756,
-    "lng": -0.1192946,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831143375",
-    "lat": 51.5189483,
-    "lng": -0.1161024,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 2,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831143376",
-    "lat": 51.5191698,
-    "lng": -0.1147473,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831143377",
-    "lat": 51.5191962,
-    "lng": -0.1195348,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831143378",
-    "lat": 51.5192673,
-    "lng": -0.1182243,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 3,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831143379",
-    "lat": 51.5194768,
-    "lng": -0.1183555,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831143380",
-    "lat": 51.5197304,
-    "lng": -0.1118781,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3831143381",
-    "lat": 51.5205123,
-    "lng": -0.1154959,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831143382",
-    "lat": 51.5205942,
-    "lng": -0.1087529,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3831143383",
-    "lat": 51.5207524,
-    "lng": -0.1123469,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3831143384",
-    "lat": 51.5212442,
-    "lng": -0.1102004,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831181969",
-    "lat": 51.5199773,
-    "lng": -0.1073446,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831181970",
-    "lat": 51.5199816,
-    "lng": -0.1072661,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831181971",
-    "lat": 51.5206685,
-    "lng": -0.108319,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831181972",
-    "lat": 51.5209701,
-    "lng": -0.1069104,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831181973",
-    "lat": 51.5215304,
-    "lng": -0.1069277,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831181974",
-    "lat": 51.5216966,
-    "lng": -0.1078238,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3833205133",
-    "lat": 51.5293422,
-    "lng": -0.1162129,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3833205134",
-    "lat": 51.5300962,
-    "lng": -0.1191519,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 3,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834448769",
-    "lat": 51.5233253,
-    "lng": -0.1125565,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834448771",
-    "lat": 51.5235244,
-    "lng": -0.1147308,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834448773",
-    "lat": 51.5286895,
-    "lng": -0.116735,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774284",
-    "lat": 51.5228778,
-    "lng": -0.1248341,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774285",
-    "lat": 51.5230332,
-    "lng": -0.121967,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774286",
-    "lat": 51.5234152,
-    "lng": -0.1234707,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774287",
-    "lat": 51.5236957,
-    "lng": -0.1209098,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774288",
-    "lat": 51.5243901,
-    "lng": -0.1259889,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3834774289",
-    "lat": 51.5246964,
-    "lng": -0.1177685,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774290",
-    "lat": 51.5249428,
-    "lng": -0.1216372,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774291",
-    "lat": 51.5255052,
-    "lng": -0.1230769,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774292",
-    "lat": 51.5258127,
-    "lng": -0.1184447,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774293",
-    "lat": 51.5261737,
-    "lng": -0.1277146,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774294",
-    "lat": 51.5266384,
-    "lng": -0.124771,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774295",
-    "lat": 51.5269337,
-    "lng": -0.1289743,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774296",
-    "lat": 51.5269789,
-    "lng": -0.1284852,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774297",
-    "lat": 51.5276868,
-    "lng": -0.1280255,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774298",
-    "lat": 51.5278388,
-    "lng": -0.1226449,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774299",
-    "lat": 51.5279278,
-    "lng": -0.1221029,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774300",
-    "lat": 51.5279297,
-    "lng": -0.1211246,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774301",
-    "lat": 51.5280688,
-    "lng": -0.1271258,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774302",
-    "lat": 51.5282459,
-    "lng": -0.1265129,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774303",
-    "lat": 51.5286555,
-    "lng": -0.1208981,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774304",
-    "lat": 51.5290052,
-    "lng": -0.1247727,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3834774305",
-    "lat": 51.5291715,
-    "lng": -0.1236991,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 15,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774306",
-    "lat": 51.5293778,
-    "lng": -0.1225762,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3834774307",
-    "lat": 51.5294306,
-    "lng": -0.1222524,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774308",
-    "lat": 51.5300737,
-    "lng": -0.1228851,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834774309",
-    "lat": 51.5300951,
-    "lng": -0.1209866,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834790771",
-    "lat": 51.5217474,
-    "lng": -0.1160564,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834790772",
-    "lat": 51.5219633,
-    "lng": -0.1153264,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834790773",
-    "lat": 51.5219619,
-    "lng": -0.1151713,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834790774",
-    "lat": 51.5228031,
-    "lng": -0.1154848,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834790775",
-    "lat": 51.5229568,
-    "lng": -0.1161475,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3834790776",
-    "lat": 51.5238383,
-    "lng": -0.1168348,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3904746767",
-    "lat": 51.5209053,
-    "lng": -0.1221435,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3904746768",
-    "lat": 51.5215666,
-    "lng": -0.1219943,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 9,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3904746769",
-    "lat": 51.522059,
-    "lng": -0.1230907,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 3,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3904818240",
-    "lat": 51.5356131,
-    "lng": -0.1898209,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3904818241",
-    "lat": 51.536037,
-    "lng": -0.1870101,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3905049681",
-    "lat": 51.5411027,
-    "lng": -0.1791419,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/4002112063",
-    "lat": 51.5283911,
-    "lng": -0.1260742,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/4002112205",
-    "lat": 51.5280627,
-    "lng": -0.1270939,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/4237160391",
-    "lat": 51.5184404,
-    "lng": -0.1285659,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no",
-      "note": "On street, solo motorcycles only"
-    }
-  },
-  {
-    "id": "node/4240455542",
-    "lat": 51.5175985,
-    "lng": -0.1286057,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/4249404262",
-    "lat": 51.5185866,
-    "lng": -0.1348045,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 9,
-    "fee": "yes",
-    "tags": {
-      "covered": "no",
-      "note": "on street"
-    }
-  },
-  {
-    "id": "node/4558469889",
-    "lat": 51.5378656,
-    "lng": -0.1391515,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/4598956433",
-    "lat": 51.5393247,
-    "lng": -0.1406286,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/5044093408",
-    "lat": 51.5392708,
-    "lng": -0.1520357,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/5067193317",
-    "lat": 51.5392896,
-    "lng": -0.1541774,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/5349848773",
-    "lat": 51.51742,
-    "lng": -0.1252464,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/5460630702",
-    "lat": 51.5462434,
-    "lng": -0.1318034,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 11,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/5976707864",
-    "lat": 51.5194048,
-    "lng": -0.1079084,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6384523735",
-    "lat": 51.5193792,
-    "lng": -0.1327142,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6524338469",
-    "lat": 51.5223517,
-    "lng": -0.1371994,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6524354168",
-    "lat": 51.5208341,
-    "lng": -0.1356505,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6524354172",
-    "lat": 51.5204521,
-    "lng": -0.1354389,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6524354174",
-    "lat": 51.5233472,
-    "lng": -0.1359544,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 16,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6524371764",
-    "lat": 51.5198213,
-    "lng": -0.1361908,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 11,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6524649805",
-    "lat": 51.5204375,
-    "lng": -0.1336248,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6524664766",
-    "lat": 51.5202998,
-    "lng": -0.1304979,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6524987944",
-    "lat": 51.5221178,
-    "lng": -0.1281867,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6524987945",
-    "lat": 51.5222448,
-    "lng": -0.1284391,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6525047405",
-    "lat": 51.5226259,
-    "lng": -0.1263354,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6525047407",
-    "lat": 51.520737,
-    "lng": -0.1258125,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6528660992",
-    "lat": 51.5243278,
-    "lng": -0.1383756,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 15,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6528660995",
-    "lat": 51.5234427,
-    "lng": -0.1422812,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6585115570",
-    "lat": 51.5567471,
-    "lng": -0.1496955,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6877640744",
-    "lat": 51.5216383,
-    "lng": -0.1277362,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6957535978",
-    "lat": 51.5186066,
-    "lng": -0.1329179,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 14,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6979180526",
-    "lat": 51.5176483,
-    "lng": -0.1341403,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no",
-      "note": "position approximate"
-    }
-  },
-  {
-    "id": "node/7799521355",
-    "lat": 51.5522117,
-    "lng": -0.1539265,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/7854413085",
-    "lat": 51.5188816,
-    "lng": -0.1313441,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 22,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/7925499759",
-    "lat": 51.542135,
-    "lng": -0.1385519,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/7977855722",
-    "lat": 51.5226249,
-    "lng": -0.1227219,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/8651759317",
-    "lat": 51.5532941,
-    "lng": -0.1614218,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/8651760917",
-    "lat": 51.5494409,
-    "lng": -0.1612127,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/11893512711",
-    "lat": 51.5175645,
-    "lng": -0.123129,
-    "borough": "Camden",
-    "street": "Motorcycle parking",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/13894839341",
-    "lat": 51.5372906,
-    "lng": -0.1246411,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/13894839342",
-    "lat": 51.5390012,
-    "lng": -0.1264284,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/14092836302",
-    "lat": 51.546546,
-    "lng": -0.1402195,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes"
-  },
-  {
-    "id": "way/235066381",
-    "lat": 51.5367218,
-    "lng": -0.1316588,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "way/500205218",
-    "lat": 51.5373032,
-    "lng": -0.1267879,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "way/557159450",
-    "lat": 51.5216519,
-    "lng": -0.1277399,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "way/569138297",
-    "lat": 51.519601,
-    "lng": -0.1072001,
-    "borough": "Camden",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
     "id": "way/1294874276",
     "lat": 51.3671391,
     "lng": -0.0971974,
@@ -1483,273 +73,6 @@ const PARKING_DATA = [
     }
   },
   {
-    "id": "way/975299090",
-    "lat": 51.4658902,
-    "lng": 0.0269083,
-    "borough": "Greenwich",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "way/977455437",
-    "lat": 51.5003938,
-    "lng": 0.0067913,
-    "borough": "Greenwich",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "way/977457224",
-    "lat": 51.4989415,
-    "lng": 0.0064504,
-    "borough": "Greenwich",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/256366622",
-    "lat": 51.5292493,
-    "lng": -0.0838663,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/1763198844",
-    "lat": 51.5243331,
-    "lng": -0.0841555,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/1774445808",
-    "lat": 51.5260174,
-    "lng": -0.0820341,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/1776830863",
-    "lat": 51.5257132,
-    "lng": -0.0819181,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3050443216",
-    "lat": 51.527401,
-    "lng": -0.0809494,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3050443231",
-    "lat": 51.5280274,
-    "lng": -0.0809382,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 2,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742218662",
-    "lat": 51.5243157,
-    "lng": -0.0760051,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 15,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742225840",
-    "lat": 51.52924,
-    "lng": -0.0779734,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3784250440",
-    "lat": 51.5210794,
-    "lng": -0.0834882,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3784250443",
-    "lat": 51.5218113,
-    "lng": -0.0833341,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3786978411",
-    "lat": 51.5450856,
-    "lng": -0.0761785,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/5160943779",
-    "lat": 51.521607,
-    "lng": -0.0833595,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/8927094718",
-    "lat": 51.5390329,
-    "lng": -0.0781477,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/9917787138",
-    "lat": 51.5235181,
-    "lng": -0.0807171,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/11433329760",
-    "lat": 51.5271612,
-    "lng": -0.0799237,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/14076434269",
-    "lat": 51.5709319,
-    "lng": -0.0946104,
-    "borough": "Hackney",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/12802947394",
-    "lat": 51.5869691,
-    "lng": -0.1168945,
-    "borough": "Haringey",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/1226107899",
-    "lat": 51.5779943,
-    "lng": -0.3363443,
-    "borough": "Harrow",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/2534126579",
-    "lat": 51.5817513,
-    "lng": -0.3343146,
-    "borough": "Harrow",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/13033713454",
-    "lat": 51.6020604,
-    "lng": -0.2905029,
-    "borough": "Harrow",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "way/855193687",
-    "lat": 51.5587916,
-    "lng": 0.2510783,
-    "borough": "Havering",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
     "id": "node/4367769571",
     "lat": 51.471965,
     "lng": -0.4548038,
@@ -1807,30 +130,6 @@ const PARKING_DATA = [
     "borough": "Hillingdon",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/2194928209",
-    "lat": 51.4924062,
-    "lng": -0.2553489,
-    "borough": "Hounslow",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/11810386620",
-    "lat": 51.4924194,
-    "lng": -0.2584119,
-    "borough": "Hounslow",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -6193,57 +4492,6 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
-    "id": "node/7820270452",
-    "lat": 51.4077173,
-    "lng": -0.3048766,
-    "borough": "Kingston-upon-Thames",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/11801780861",
-    "lat": 51.4281756,
-    "lng": -0.2628766,
-    "borough": "Kingston-upon-Thames",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/11801780862",
-    "lat": 51.4290735,
-    "lng": -0.2673199,
-    "borough": "Kingston-upon-Thames",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/11809988840",
-    "lat": 51.4294907,
-    "lng": -0.2673693,
-    "borough": "Kingston-upon-Thames",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "way/1370563476",
-    "lat": 51.3917318,
-    "lng": -0.307827,
-    "borough": "Kingston-upon-Thames",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
     "id": "node/264794208",
     "lat": 51.4908164,
     "lng": -0.1036794,
@@ -8638,687 +6886,6 @@ const PARKING_DATA = [
     }
   },
   {
-    "id": "way/1291595493",
-    "lat": 51.4670756,
-    "lng": 0.0070092,
-    "borough": "Lewisham",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/377498323",
-    "lat": 51.5152572,
-    "lng": -0.0765117,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/675734348",
-    "lat": 51.5113439,
-    "lng": -0.0776892,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/2502516622",
-    "lat": 51.5174876,
-    "lng": -0.0951594,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 128,
-    "fee": "no",
-    "tags": {
-      "covered": "yes"
-    }
-  },
-  {
-    "id": "node/2502519440",
-    "lat": 51.5118466,
-    "lng": -0.0999938,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "yes"
-    }
-  },
-  {
-    "id": "node/2502532390",
-    "lat": 51.5088229,
-    "lng": -0.0801535,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 30,
-    "fee": "no",
-    "tags": {
-      "covered": "yes"
-    }
-  },
-  {
-    "id": "node/2502545041",
-    "lat": 51.5103034,
-    "lng": -0.0732217,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no",
-    "tags": {
-      "covered": "yes"
-    }
-  },
-  {
-    "id": "node/2545230434",
-    "lat": 51.5168298,
-    "lng": -0.0819058,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/2642878643",
-    "lat": 51.5154683,
-    "lng": -0.0880355,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3706490528",
-    "lat": 51.5158836,
-    "lng": -0.0777791,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3784194486",
-    "lat": 51.5097626,
-    "lng": -0.084911,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3784194487",
-    "lat": 51.509794,
-    "lng": -0.0810605,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3784194488",
-    "lat": 51.5098757,
-    "lng": -0.0782069,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3784194489",
-    "lat": 51.5102739,
-    "lng": -0.0791882,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "no"
-  },
-  {
-    "id": "node/3784194490",
-    "lat": 51.5104502,
-    "lng": -0.0844451,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3784194491",
-    "lat": 51.5105594,
-    "lng": -0.0753826,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "yes"
-    }
-  },
-  {
-    "id": "node/3784194492",
-    "lat": 51.510654,
-    "lng": -0.0786077,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3784194493",
-    "lat": 51.5110586,
-    "lng": -0.0814268,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3784194494",
-    "lat": 51.5114812,
-    "lng": -0.0796524,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3784194495",
-    "lat": 51.5117553,
-    "lng": -0.0775442,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3784194497",
-    "lat": 51.5137021,
-    "lng": -0.0814339,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3784194498",
-    "lat": 51.5139305,
-    "lng": -0.078943,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3784250434",
-    "lat": 51.517566,
-    "lng": -0.0850216,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 15,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3785507254",
-    "lat": 51.518097,
-    "lng": -0.0871828,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3785509157",
-    "lat": 51.5221782,
-    "lng": -0.0946296,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3785509725",
-    "lat": 51.5187171,
-    "lng": -0.0905869,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3785538137",
-    "lat": 51.5141542,
-    "lng": -0.0913954,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3785538138",
-    "lat": 51.514616,
-    "lng": -0.0955293,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3785538139",
-    "lat": 51.5147286,
-    "lng": -0.0906757,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3785538140",
-    "lat": 51.5148753,
-    "lng": -0.0925431,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3785538141",
-    "lat": 51.5153051,
-    "lng": -0.0953577,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3785538142",
-    "lat": 51.5159191,
-    "lng": -0.0955848,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3785538143",
-    "lat": 51.5162872,
-    "lng": -0.0942667,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3785601098",
-    "lat": 51.5106317,
-    "lng": -0.0888634,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3785601099",
-    "lat": 51.5110214,
-    "lng": -0.0918692,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 18,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3785601100",
-    "lat": 51.5110178,
-    "lng": -0.0968913,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3785601102",
-    "lat": 51.5128233,
-    "lng": -0.0950139,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no"
-  },
-  {
-    "id": "node/3785601104",
-    "lat": 51.5154724,
-    "lng": -0.1047036,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3785601105",
-    "lat": 51.5168895,
-    "lng": -0.1048452,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3786986594",
-    "lat": 51.5174637,
-    "lng": -0.1036191,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3786986595",
-    "lat": 51.518524,
-    "lng": -0.1016898,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3786986596",
-    "lat": 51.5188683,
-    "lng": -0.0988365,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3787002107",
-    "lat": 51.5116534,
-    "lng": -0.1080324,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3787002108",
-    "lat": 51.512401,
-    "lng": -0.106827,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3787002109",
-    "lat": 51.512405,
-    "lng": -0.1062237,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3787002110",
-    "lat": 51.5125183,
-    "lng": -0.1083053,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3787002111",
-    "lat": 51.5125471,
-    "lng": -0.1065643,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3787002112",
-    "lat": 51.5128679,
-    "lng": -0.1058937,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3830580700",
-    "lat": 51.5152922,
-    "lng": -0.1056667,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3830580701",
-    "lat": 51.5153039,
-    "lng": -0.1092592,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 9,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3830580703",
-    "lat": 51.5165891,
-    "lng": -0.1075912,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3830580704",
-    "lat": 51.516877,
-    "lng": -0.1073332,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3830580705",
-    "lat": 51.5170184,
-    "lng": -0.1110072,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3830580706",
-    "lat": 51.5171068,
-    "lng": -0.1124792,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3830580707",
-    "lat": 51.5173175,
-    "lng": -0.109089,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3830580708",
-    "lat": 51.517385,
-    "lng": -0.1118997,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3830580709",
-    "lat": 51.517885,
-    "lng": -0.1094971,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 30,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/5378437715",
-    "lat": 51.5172282,
-    "lng": -0.1128914,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/5424332085",
-    "lat": 51.5165255,
-    "lng": -0.0927346,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 14,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/9135848932",
-    "lat": 51.5111318,
-    "lng": -0.0745861,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "way/814784267",
-    "lat": 51.512202,
-    "lng": -0.0990977,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "way/996743269",
-    "lat": 51.5180803,
-    "lng": -0.1033423,
-    "borough": "City of London",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6323052663",
-    "lat": 51.4093259,
-    "lng": -0.2324511,
-    "borough": "Merton",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/8880432579",
-    "lat": 51.4228298,
-    "lng": -0.1768858,
-    "borough": "Merton",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
     "id": "node/6520952095",
     "lat": 51.5026588,
     "lng": 0.0508399,
@@ -9411,1188 +6978,6 @@ const PARKING_DATA = [
     "tags": {
       "covered": "no"
     }
-  },
-  {
-    "id": "node/9370489902",
-    "lat": 51.4619537,
-    "lng": -0.3044616,
-    "borough": "Richmond-upon-Thames",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/675734354",
-    "lat": 51.5137276,
-    "lng": -0.0709944,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742197866",
-    "lat": 51.5219263,
-    "lng": -0.0637035,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3742197867",
-    "lat": 51.5220342,
-    "lng": -0.0646847,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3742197868",
-    "lat": 51.5230476,
-    "lng": -0.0422895,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3742197869",
-    "lat": 51.523862,
-    "lng": -0.0547855,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742197870",
-    "lat": 51.5260653,
-    "lng": -0.0635477,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3742197871",
-    "lat": 51.5280009,
-    "lng": -0.0514494,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742197872",
-    "lat": 51.5306543,
-    "lng": -0.0572287,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3742197873",
-    "lat": 51.5321535,
-    "lng": -0.0627259,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3742197874",
-    "lat": 51.5336862,
-    "lng": -0.0573765,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742197875",
-    "lat": 51.5345253,
-    "lng": -0.0557998,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742218659",
-    "lat": 51.5169626,
-    "lng": -0.0726658,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742218660",
-    "lat": 51.5215355,
-    "lng": -0.0717116,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742218661",
-    "lat": 51.5232929,
-    "lng": -0.0697906,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3742218663",
-    "lat": 51.524716,
-    "lng": -0.0758012,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3742218664",
-    "lat": 51.5281484,
-    "lng": -0.0741936,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742225841",
-    "lat": 51.5295079,
-    "lng": -0.0700294,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3742225842",
-    "lat": 51.5305284,
-    "lng": -0.0714844,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3777197512",
-    "lat": 51.5122331,
-    "lng": -0.0681731,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3777197513",
-    "lat": 51.5124043,
-    "lng": -0.046718,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3777197514",
-    "lat": 51.5128269,
-    "lng": -0.0535885,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3777197515",
-    "lat": 51.5149771,
-    "lng": -0.0530998,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3777197516",
-    "lat": 51.5151696,
-    "lng": -0.0651979,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3777197517",
-    "lat": 51.515412,
-    "lng": -0.0586089,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3777197518",
-    "lat": 51.5183541,
-    "lng": -0.0654116,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3777204656",
-    "lat": 51.5041214,
-    "lng": -0.0598632,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 2,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3777208357",
-    "lat": 51.5069194,
-    "lng": -0.0525145,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3777208358",
-    "lat": 51.508723,
-    "lng": -0.0633747,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3783852524",
-    "lat": 51.5034822,
-    "lng": -0.0617264,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3783852525",
-    "lat": 51.5050172,
-    "lng": -0.0690369,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3783943321",
-    "lat": 51.5149939,
-    "lng": -0.0727653,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 15,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3783943324",
-    "lat": 51.5203703,
-    "lng": -0.0784706,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3785601097",
-    "lat": 51.4999416,
-    "lng": -0.0185247,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3785633051",
-    "lat": 51.5246915,
-    "lng": -0.0336685,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3785650121",
-    "lat": 51.5088848,
-    "lng": -0.0078039,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3785650122",
-    "lat": 51.5089731,
-    "lng": -0.0170967,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3785651297",
-    "lat": 51.5319147,
-    "lng": -0.0360959,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3785651313",
-    "lat": 51.5294831,
-    "lng": -0.0314202,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "yes"
-    }
-  },
-  {
-    "id": "node/6532446738",
-    "lat": 51.5087869,
-    "lng": -0.0138681,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6547635098",
-    "lat": 51.5093195,
-    "lng": -0.0016988,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/10075117055",
-    "lat": 51.5189018,
-    "lng": -0.0589125,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 18,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/10599562140",
-    "lat": 51.510368,
-    "lng": -0.0139288,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/11090072530",
-    "lat": 51.5055174,
-    "lng": -0.0214355,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/11893422928",
-    "lat": 51.5193569,
-    "lng": -0.0718046,
-    "borough": "Tower Hamlets",
-    "street": "Motorcycle parking",
-    "capacity": 5,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/12061610189",
-    "lat": 51.514752,
-    "lng": -0.0555355,
-    "borough": "Tower Hamlets",
-    "street": "Motorcycle parking",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/12685335738",
-    "lat": 51.5231008,
-    "lng": -0.0430193,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753611888",
-    "lat": 51.5140756,
-    "lng": -0.0361832,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753611889",
-    "lat": 51.5264342,
-    "lng": -0.0367051,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 2,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753611890",
-    "lat": 51.5238959,
-    "lng": -0.0300771,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753611891",
-    "lat": 51.5283322,
-    "lng": -0.0236273,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753611892",
-    "lat": 51.5289437,
-    "lng": -0.0383305,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 2,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753611893",
-    "lat": 51.5340906,
-    "lng": -0.0373181,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753611894",
-    "lat": 51.5305376,
-    "lng": -0.0308342,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753611895",
-    "lat": 51.5324973,
-    "lng": -0.0237846,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753611896",
-    "lat": 51.5324973,
-    "lng": -0.0237846,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 3,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753611898",
-    "lat": 51.5398693,
-    "lng": -0.0284468,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753611899",
-    "lat": 51.5289827,
-    "lng": -0.0200884,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 3,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753611900",
-    "lat": 51.519524,
-    "lng": -0.0718037,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626676",
-    "lat": 51.5089529,
-    "lng": -0.0069093,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626677",
-    "lat": 51.4960637,
-    "lng": -0.0193831,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626678",
-    "lat": 51.4919155,
-    "lng": -0.0146706,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/13753626679",
-    "lat": 51.5097865,
-    "lng": 0.0003822,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626680",
-    "lat": 51.5091734,
-    "lng": -0.0192835,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626681",
-    "lat": 51.5091734,
-    "lng": -0.0192835,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626682",
-    "lat": 51.5114684,
-    "lng": -0.0549473,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626683",
-    "lat": 51.5069768,
-    "lng": -0.0551062,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626684",
-    "lat": 51.5112793,
-    "lng": -0.0535646,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626685",
-    "lat": 51.511534,
-    "lng": -0.0502561,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 1,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626686",
-    "lat": 51.5087377,
-    "lng": -0.0296368,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626687",
-    "lat": 51.5172777,
-    "lng": -0.0561904,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626688",
-    "lat": 51.5191508,
-    "lng": -0.0529296,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626689",
-    "lat": 51.5195186,
-    "lng": -0.0561457,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626690",
-    "lat": 51.5167828,
-    "lng": -0.0492451,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626691",
-    "lat": 51.5145863,
-    "lng": -0.0395496,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 2,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626692",
-    "lat": 51.5132018,
-    "lng": -0.0390601,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 2,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626693",
-    "lat": 51.5199938,
-    "lng": -0.0457984,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626694",
-    "lat": 51.5043575,
-    "lng": -0.0660561,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626695",
-    "lat": 51.5042403,
-    "lng": -0.0588388,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 2,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626696",
-    "lat": 51.5082369,
-    "lng": -0.0738871,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/13753626697",
-    "lat": 51.5139184,
-    "lng": -0.066646,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753626699",
-    "lat": 51.5133289,
-    "lng": -0.0702365,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/13753626700",
-    "lat": 51.5137388,
-    "lng": -0.0712051,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753628899",
-    "lat": 51.5238113,
-    "lng": -0.059244,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753628900",
-    "lat": 51.5265021,
-    "lng": -0.0616141,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656702",
-    "lat": 51.540831,
-    "lng": -0.0220502,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656703",
-    "lat": 51.5159662,
-    "lng": -0.0252362,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656704",
-    "lat": 51.5143674,
-    "lng": -0.0327828,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656705",
-    "lat": 51.5179682,
-    "lng": -0.0338923,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656801",
-    "lat": 51.5172226,
-    "lng": -0.0756688,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 13,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656802",
-    "lat": 51.519524,
-    "lng": -0.0718037,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656803",
-    "lat": 51.516779,
-    "lng": -0.0749112,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656804",
-    "lat": 51.5220477,
-    "lng": -0.0721857,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656806",
-    "lat": 51.5167074,
-    "lng": -0.074233,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 14,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656807",
-    "lat": 51.519524,
-    "lng": -0.0718037,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 14,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656808",
-    "lat": 51.5249062,
-    "lng": -0.0740275,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 9,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656809",
-    "lat": 51.5272998,
-    "lng": -0.0572328,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 3,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656810",
-    "lat": 51.5244487,
-    "lng": -0.0746327,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656811",
-    "lat": 51.5255896,
-    "lng": -0.0730421,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 3,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656813",
-    "lat": 51.5230999,
-    "lng": -0.0530175,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656814",
-    "lat": 51.5223052,
-    "lng": -0.0536888,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656815",
-    "lat": 51.5346995,
-    "lng": -0.0549678,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656816",
-    "lat": 51.5256283,
-    "lng": -0.0480393,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656817",
-    "lat": 51.5291322,
-    "lng": -0.0519024,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656901",
-    "lat": 51.5214383,
-    "lng": -0.0558757,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656902",
-    "lat": 51.5272998,
-    "lng": -0.0572328,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656903",
-    "lat": 51.5272998,
-    "lng": -0.0572328,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656904",
-    "lat": 51.5308431,
-    "lng": -0.0681383,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 3,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656905",
-    "lat": 51.5295862,
-    "lng": -0.0699499,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656906",
-    "lat": 51.5301382,
-    "lng": -0.0712604,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656907",
-    "lat": 51.5288771,
-    "lng": -0.0701471,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no"
-  },
-  {
-    "id": "way/1370044709",
-    "lat": 51.5230745,
-    "lng": -0.0422141,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/6019793707",
-    "lat": 51.4644025,
-    "lng": -0.160909,
-    "borough": "Wandsworth",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/7433707157",
-    "lat": 51.4631518,
-    "lng": -0.1690428,
-    "borough": "Wandsworth",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/9583998716",
-    "lat": 51.4617408,
-    "lng": -0.205251,
-    "borough": "Wandsworth",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/11053620255",
-    "lat": 51.4721511,
-    "lng": -0.1668431,
-    "borough": "Wandsworth",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/13807247870",
-    "lat": 51.4739102,
-    "lng": -0.1387878,
-    "borough": "Wandsworth",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
-  },
-  {
-    "id": "node/3742145004",
-    "lat": 51.5309623,
-    "lng": -0.2153028,
-    "borough": "Brent",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "no"
   },
   {
     "id": "node/287453629",
@@ -10736,3429 +7121,57 @@ const PARKING_DATA = [
     }
   },
   {
-    "id": "node/385549573",
-    "lat": 51.5166209,
-    "lng": -0.1350032,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 16,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/577250901",
-    "lat": 51.5162857,
-    "lng": -0.143474,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 30,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/691084113",
-    "lat": 51.5161744,
-    "lng": -0.1407385,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 22,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/852122478",
-    "lat": 51.5171067,
-    "lng": -0.1532972,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/1254235368",
-    "lat": 51.4974871,
-    "lng": -0.1293917,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/1261891682",
-    "lat": 51.5111684,
-    "lng": -0.1271168,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/1330788615",
-    "lat": 51.5134517,
-    "lng": -0.1358794,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 14,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/1431889036",
-    "lat": 51.5125648,
-    "lng": -0.1347433,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/1616149816",
-    "lat": 51.5147109,
-    "lng": -0.1218088,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 18,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/1637831618",
-    "lat": 51.5099276,
-    "lng": -0.1311504,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/1933870074",
-    "lat": 51.5191159,
-    "lng": -0.1425068,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 18,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/2069574545",
-    "lat": 51.5104642,
-    "lng": -0.1242247,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 14,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/2272518816",
-    "lat": 51.5136314,
-    "lng": -0.1499722,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/2272756863",
-    "lat": 51.5148858,
-    "lng": -0.1514702,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/2305462649",
-    "lat": 51.5157482,
-    "lng": -0.1568241,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 15,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/2305470395",
-    "lat": 51.5150121,
-    "lng": -0.15702,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/2784682640",
-    "lat": 51.5130507,
-    "lng": -0.1374412,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/2787909424",
-    "lat": 51.5138696,
-    "lng": -0.1346828,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/2877480494",
-    "lat": 51.5142184,
-    "lng": -0.1329484,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3192293277",
-    "lat": 51.5080333,
-    "lng": -0.1409566,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3454789695",
-    "lat": 51.5132602,
-    "lng": -0.1451151,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3516406605",
-    "lat": 51.518765,
-    "lng": -0.1442848,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3521406623",
-    "lat": 51.5189773,
-    "lng": -0.1419937,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3524025828",
-    "lat": 51.5178956,
-    "lng": -0.139,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 9,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3561275551",
-    "lat": 51.5127935,
-    "lng": -0.1550447,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3615938882",
-    "lat": 51.5166955,
-    "lng": -0.1756128,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3651115230",
-    "lat": 51.5253686,
-    "lng": -0.1782094,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3740824137",
-    "lat": 51.5248911,
-    "lng": -0.1882251,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3740829888",
-    "lat": 51.5241794,
-    "lng": -0.1822337,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3740829889",
-    "lat": 51.5246151,
-    "lng": -0.1795946,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3740831112",
-    "lat": 51.5205071,
-    "lng": -0.1758469,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3740831114",
-    "lat": 51.5240605,
-    "lng": -0.1785206,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3740831144",
-    "lat": 51.5271231,
-    "lng": -0.1826562,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3740837347",
-    "lat": 51.5244915,
-    "lng": -0.1851444,
-    "borough": "Westminster",
+    "id": "node/6019793707",
+    "lat": 51.4644025,
+    "lng": -0.160909,
+    "borough": "Wandsworth",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 6,
-    "fee": "yes",
+    "fee": "no",
     "tags": {
       "covered": "no"
     }
   },
   {
-    "id": "node/3740838764",
-    "lat": 51.5245488,
-    "lng": -0.1904225,
-    "borough": "Westminster",
+    "id": "node/7433707157",
+    "lat": 51.4631518,
+    "lng": -0.1690428,
+    "borough": "Wandsworth",
     "street": "Solo Motorcycle Parking Bay",
-    "capacity": 15,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3740838765",
-    "lat": 51.5260634,
-    "lng": -0.1873647,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3740838766",
-    "lat": 51.5276017,
-    "lng": -0.1901992,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3740839724",
-    "lat": 51.5241718,
-    "lng": -0.1913995,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3740841209",
-    "lat": 51.523607,
-    "lng": -0.1944709,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3740849622",
-    "lat": 51.5229282,
-    "lng": -0.2009683,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3740849623",
-    "lat": 51.5247665,
-    "lng": -0.2044571,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3740849624",
-    "lat": 51.525064,
-    "lng": -0.1962444,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3740849725",
-    "lat": 51.5252835,
-    "lng": -0.204204,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742117631",
-    "lat": 51.5309396,
-    "lng": -0.2144747,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742117633",
-    "lat": 51.5310766,
-    "lng": -0.2138836,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742144996",
-    "lat": 51.5266916,
-    "lng": -0.2078459,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 3,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742144997",
-    "lat": 51.526758,
-    "lng": -0.2071339,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742144998",
-    "lat": 51.5274203,
-    "lng": -0.2136625,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742144999",
-    "lat": 51.5277049,
-    "lng": -0.2078246,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742145001",
-    "lat": 51.5281078,
-    "lng": -0.2063772,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742145002",
-    "lat": 51.5300331,
-    "lng": -0.2111427,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742145003",
-    "lat": 51.5304512,
-    "lng": -0.2115828,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742145005",
-    "lat": 51.5321084,
-    "lng": -0.2099681,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742145006",
-    "lat": 51.5322208,
-    "lng": -0.2027194,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "yes"
-    }
-  },
-  {
-    "id": "node/3742145007",
-    "lat": 51.5324132,
-    "lng": -0.203743,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742149829",
-    "lat": 51.5290089,
-    "lng": -0.2042946,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742149830",
-    "lat": 51.5310011,
-    "lng": -0.2039638,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742149831",
-    "lat": 51.5320357,
-    "lng": -0.202265,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742171855",
-    "lat": 51.5246798,
-    "lng": -0.201061,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742171856",
-    "lat": 51.526281,
-    "lng": -0.200653,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742171857",
-    "lat": 51.5264482,
-    "lng": -0.2014794,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742171858",
-    "lat": 51.5272362,
-    "lng": -0.2038638,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742171859",
-    "lat": 51.5278823,
-    "lng": -0.2026105,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742171860",
-    "lat": 51.5279778,
-    "lng": -0.2014086,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742171861",
-    "lat": 51.5287621,
-    "lng": -0.2022999,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742171862",
-    "lat": 51.52933,
-    "lng": -0.1987192,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742171863",
-    "lat": 51.5303876,
-    "lng": -0.1987743,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742171864",
-    "lat": 51.5308472,
-    "lng": -0.1997973,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742178321",
-    "lat": 51.5258549,
-    "lng": -0.1977551,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742178322",
-    "lat": 51.5269737,
-    "lng": -0.1971334,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742178323",
-    "lat": 51.5278082,
-    "lng": -0.1945561,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742178324",
-    "lat": 51.5281496,
-    "lng": -0.1983191,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742178425",
-    "lat": 51.528359,
-    "lng": -0.1916032,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3742178426",
-    "lat": 51.5313035,
-    "lng": -0.1864013,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3748785048",
-    "lat": 51.5111309,
-    "lng": -0.18606,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3748785049",
-    "lat": 51.5111353,
-    "lng": -0.1860199,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3748785050",
-    "lat": 51.5123188,
-    "lng": -0.1806958,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3748785051",
-    "lat": 51.5124014,
-    "lng": -0.1802518,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3748785052",
-    "lat": 51.5124131,
-    "lng": -0.1823927,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3748785053",
-    "lat": 51.5138846,
-    "lng": -0.185851,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3748785054",
-    "lat": 51.5138116,
-    "lng": -0.1711335,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 3,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3748785055",
-    "lat": 51.513904,
-    "lng": -0.163106,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3748785056",
-    "lat": 51.5141755,
-    "lng": -0.1829363,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 2,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3748785057",
-    "lat": 51.514185,
-    "lng": -0.180808,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3748785058",
-    "lat": 51.5145823,
-    "lng": -0.1743227,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 14,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3748785060",
-    "lat": 51.5156243,
-    "lng": -0.1828765,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3748785061",
-    "lat": 51.515415,
-    "lng": -0.1648955,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3748785062",
-    "lat": 51.5157419,
-    "lng": -0.1664524,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3748785063",
-    "lat": 51.5158388,
-    "lng": -0.1772205,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3748785065",
-    "lat": 51.516753,
-    "lng": -0.1657995,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3748785066",
-    "lat": 51.5173823,
-    "lng": -0.1862308,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3748785067",
-    "lat": 51.5177503,
-    "lng": -0.1739743,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3748785068",
-    "lat": 51.5179462,
-    "lng": -0.1929563,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3748785069",
-    "lat": 51.5181481,
-    "lng": -0.1918094,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3748785070",
-    "lat": 51.5185469,
-    "lng": -0.1944736,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3748785071",
-    "lat": 51.5188075,
-    "lng": -0.168927,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3748785072",
-    "lat": 51.5189059,
-    "lng": -0.1916104,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3748785073",
-    "lat": 51.5189278,
-    "lng": -0.1773769,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3748785074",
-    "lat": 51.5191459,
-    "lng": -0.1941081,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3748785075",
-    "lat": 51.519567,
-    "lng": -0.172069,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 16,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3750117034",
-    "lat": 51.5120217,
-    "lng": -0.1922375,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3750117035",
-    "lat": 51.5121751,
-    "lng": -0.1886548,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3750117036",
-    "lat": 51.5127787,
-    "lng": -0.1933973,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3750117037",
-    "lat": 51.5137063,
-    "lng": -0.1895901,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3750117039",
-    "lat": 51.5139669,
-    "lng": -0.1877251,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3750117041",
-    "lat": 51.5146344,
-    "lng": -0.194868,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3750117042",
-    "lat": 51.5147032,
-    "lng": -0.1907751,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3750117043",
-    "lat": 51.5147739,
-    "lng": -0.1937594,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3750117045",
-    "lat": 51.5157883,
-    "lng": -0.1894128,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3750117046",
-    "lat": 51.5169737,
-    "lng": -0.1907484,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3787040019",
-    "lat": 51.506876,
-    "lng": -0.1242564,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3787040020",
-    "lat": 51.5087109,
-    "lng": -0.1223403,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3787040021",
-    "lat": 51.5090697,
-    "lng": -0.1215248,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "yes"
-    }
-  },
-  {
-    "id": "node/3787040022",
-    "lat": 51.5104022,
-    "lng": -0.1193648,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3787040023",
-    "lat": 51.5111118,
-    "lng": -0.114619,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3787040024",
-    "lat": 51.5113608,
-    "lng": -0.1132666,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3787040026",
-    "lat": 51.5121451,
-    "lng": -0.1172474,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3787040027",
-    "lat": 51.5122311,
-    "lng": -0.1141367,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3787080565",
-    "lat": 51.499328,
-    "lng": -0.1333284,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3787080566",
-    "lat": 51.4996834,
-    "lng": -0.1336381,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3787080567",
-    "lat": 51.4997541,
-    "lng": -0.1318685,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3787080568",
-    "lat": 51.4998231,
-    "lng": -0.1326371,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 16,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3787080569",
-    "lat": 51.4998313,
-    "lng": -0.1306003,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3787080570",
-    "lat": 51.5002502,
-    "lng": -0.1318954,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3787098831",
-    "lat": 51.497098,
-    "lng": -0.1450183,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3787098832",
-    "lat": 51.4973732,
-    "lng": -0.146631,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3787098833",
-    "lat": 51.4980603,
-    "lng": -0.1397427,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3787098834",
-    "lat": 51.4982516,
-    "lng": -0.1429836,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3787098835",
-    "lat": 51.4983686,
-    "lng": -0.1401751,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3787098836",
-    "lat": 51.4985272,
-    "lng": -0.1409618,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3787098837",
-    "lat": 51.4986057,
-    "lng": -0.1427582,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3787098838",
-    "lat": 51.4986983,
-    "lng": -0.1417392,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3831143366",
-    "lat": 51.5147434,
-    "lng": -0.114882,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831143367",
-    "lat": 51.5148946,
-    "lng": -0.1153099,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831143368",
-    "lat": 51.5149584,
-    "lng": -0.1153534,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831143369",
-    "lat": 51.5149981,
-    "lng": -0.1122903,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3831143370",
-    "lat": 51.5151112,
-    "lng": -0.115272,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3860641085",
-    "lat": 51.5096858,
-    "lng": -0.1268247,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3860641466",
-    "lat": 51.5100464,
-    "lng": -0.1269695,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3876173724",
-    "lat": 51.5108414,
-    "lng": -0.1377686,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3876177714",
-    "lat": 51.5110865,
-    "lng": -0.1380665,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3876296557",
-    "lat": 51.5108585,
-    "lng": -0.136693,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3876316095",
-    "lat": 51.5148292,
-    "lng": -0.1514511,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3905021543",
-    "lat": 51.5324036,
-    "lng": -0.1812319,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3905037119",
-    "lat": 51.5316877,
-    "lng": -0.1791686,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3905133679",
-    "lat": 51.5279712,
-    "lng": -0.1766958,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3905165720",
-    "lat": 51.5286165,
-    "lng": -0.1695283,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3905165721",
-    "lat": 51.5308817,
-    "lng": -0.1718627,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3905232123",
-    "lat": 51.5205689,
-    "lng": -0.1676928,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3905232124",
-    "lat": 51.5210428,
-    "lng": -0.1692583,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3905232126",
-    "lat": 51.5233984,
-    "lng": -0.170021,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3905232127",
-    "lat": 51.5239431,
-    "lng": -0.1738109,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 1,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906127287",
-    "lat": 51.5224313,
-    "lng": -0.1622538,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906127288",
-    "lat": 51.5228901,
-    "lng": -0.1616856,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906127289",
-    "lat": 51.5231223,
-    "lng": -0.1646595,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906127291",
-    "lat": 51.5234912,
-    "lng": -0.1612487,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 9,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906127292",
-    "lat": 51.5235124,
-    "lng": -0.161107,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906127293",
-    "lat": 51.5249818,
-    "lng": -0.1628026,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 3,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906176887",
-    "lat": 51.5162069,
-    "lng": -0.1629024,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3906176888",
-    "lat": 51.516736,
-    "lng": -0.1589309,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906176889",
-    "lat": 51.5169362,
-    "lng": -0.1649197,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 3,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906176890",
-    "lat": 51.5180238,
-    "lng": -0.1659176,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906176891",
-    "lat": 51.5185868,
-    "lng": -0.1612151,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906176892",
-    "lat": 51.5187383,
-    "lng": -0.1645092,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906176893",
-    "lat": 51.5188456,
-    "lng": -0.15965,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3906176894",
-    "lat": 51.5190652,
-    "lng": -0.1632341,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906176895",
-    "lat": 51.5193018,
-    "lng": -0.165611,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906176896",
-    "lat": 51.5196694,
-    "lng": -0.1635177,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906176897",
-    "lat": 51.5197407,
-    "lng": -0.1599842,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906176898",
-    "lat": 51.5209862,
-    "lng": -0.160839,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906199405",
-    "lat": 51.5167109,
-    "lng": -0.1562911,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3906199406",
-    "lat": 51.5190729,
-    "lng": -0.1575983,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3906199407",
-    "lat": 51.5192426,
-    "lng": -0.1574404,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3906199408",
-    "lat": 51.5200332,
-    "lng": -0.1571559,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 15,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906199409",
-    "lat": 51.5211692,
-    "lng": -0.1592695,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 3,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906218227",
-    "lat": 51.5212255,
-    "lng": -0.1538776,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906218228",
-    "lat": 51.521478,
-    "lng": -0.1570229,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906218229",
-    "lat": 51.5224198,
-    "lng": -0.1542395,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906430130",
-    "lat": 51.5159051,
-    "lng": -0.1516296,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906430131",
-    "lat": 51.5164098,
-    "lng": -0.1530003,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906430132",
-    "lat": 51.5167126,
-    "lng": -0.1520888,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906430133",
-    "lat": 51.5169734,
-    "lng": -0.153109,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 1,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906430134",
-    "lat": 51.5170795,
-    "lng": -0.1524953,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3906430135",
-    "lat": 51.5184742,
-    "lng": -0.1551734,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3906430136",
-    "lat": 51.5194693,
-    "lng": -0.1559792,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 15,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906430138",
-    "lat": 51.5197213,
-    "lng": -0.1545472,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906430139",
-    "lat": 51.5200488,
-    "lng": -0.1559608,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3906494501",
-    "lat": 51.5212092,
-    "lng": -0.1505606,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906494502",
-    "lat": 51.5213957,
-    "lng": -0.1493437,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906494503",
-    "lat": 51.5224983,
-    "lng": -0.1460661,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906494504",
-    "lat": 51.5225083,
-    "lng": -0.1459372,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906494505",
-    "lat": 51.5227971,
-    "lng": -0.1494123,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3906500806",
-    "lat": 51.5222605,
-    "lng": -0.1447034,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906862978",
-    "lat": 51.5190765,
-    "lng": -0.1489568,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906862979",
-    "lat": 51.5193907,
-    "lng": -0.1498872,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3906862980",
-    "lat": 51.519562,
-    "lng": -0.1503602,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3906862981",
-    "lat": 51.5195914,
-    "lng": -0.1471931,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906862983",
-    "lat": 51.5199561,
-    "lng": -0.1474762,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906862984",
-    "lat": 51.5200383,
-    "lng": -0.1502493,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3906862986",
-    "lat": 51.5213455,
-    "lng": -0.1439389,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906862987",
-    "lat": 51.5218001,
-    "lng": -0.1435574,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906990551",
-    "lat": 51.5179102,
-    "lng": -0.1499029,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906990553",
-    "lat": 51.5187715,
-    "lng": -0.1427456,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 16,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906990554",
-    "lat": 51.5188343,
-    "lng": -0.142735,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906990555",
-    "lat": 51.5189759,
-    "lng": -0.1444725,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906990556",
-    "lat": 51.519117,
-    "lng": -0.1428697,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3906992857",
-    "lat": 51.519535,
-    "lng": -0.1447807,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3907004616",
-    "lat": 51.5155076,
-    "lng": -0.1468175,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3907004617",
-    "lat": 51.5155119,
-    "lng": -0.1473,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3907004618",
-    "lat": 51.5155557,
-    "lng": -0.1470518,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3907004619",
-    "lat": 51.5161893,
-    "lng": -0.1486559,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3907004620",
-    "lat": 51.5167196,
-    "lng": -0.1456661,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3907004621",
-    "lat": 51.5167465,
-    "lng": -0.1443123,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3907040912",
-    "lat": 51.5138722,
-    "lng": -0.1699491,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/3970401889",
-    "lat": 51.5073449,
-    "lng": -0.1433175,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3971293961",
-    "lat": 51.5075265,
-    "lng": -0.1424807,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/4153886664",
-    "lat": 51.5131113,
-    "lng": -0.148365,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/4307486646",
-    "lat": 51.519391,
-    "lng": -0.1396487,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/4427248747",
-    "lat": 51.5124819,
-    "lng": -0.1214371,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/4655387492",
-    "lat": 51.5120087,
-    "lng": -0.1193884,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/4841067224",
-    "lat": 51.5079681,
-    "lng": -0.1449927,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/5138685169",
-    "lat": 51.4964225,
-    "lng": -0.1319948,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/5138685198",
-    "lat": 51.497521,
-    "lng": -0.1327281,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/5138687641",
-    "lat": 51.497538,
-    "lng": -0.13201,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/5138691389",
-    "lat": 51.4963165,
-    "lng": -0.1369967,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 30,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/5138691707",
-    "lat": 51.4967159,
-    "lng": -0.1383542,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/5146908026",
-    "lat": 51.5064463,
-    "lng": -0.1501968,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/5146908027",
-    "lat": 51.5063703,
-    "lng": -0.1506658,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/5200394264",
-    "lat": 51.5059217,
-    "lng": -0.1492155,
-    "borough": "Westminster",
-    "street": "Motocycle parking",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/5254666397",
-    "lat": 51.5089392,
-    "lng": -0.1493185,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/5375732597",
-    "lat": 51.5201039,
-    "lng": -0.1434908,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/5483125475",
-    "lat": 51.5098423,
-    "lng": -0.1253511,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/5649389688",
-    "lat": 51.5066702,
-    "lng": -0.1349716,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 74,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/5991176946",
-    "lat": 51.5210045,
-    "lng": -0.1420713,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6161766771",
-    "lat": 51.5192527,
-    "lng": -0.1391194,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6250284705",
-    "lat": 51.5088421,
-    "lng": -0.1454134,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/6311878823",
-    "lat": 51.5209918,
-    "lng": -0.1570762,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6312015489",
-    "lat": 51.525153,
-    "lng": -0.1635193,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6524235920",
-    "lat": 51.5081905,
-    "lng": -0.1304513,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes"
-  },
-  {
-    "id": "node/6524252945",
-    "lat": 51.5184568,
-    "lng": -0.1374319,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6524302794",
-    "lat": 51.512319,
-    "lng": -0.1328292,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6524303291",
-    "lat": 51.5152102,
-    "lng": -0.1353659,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6528435824",
-    "lat": 51.5170608,
-    "lng": -0.1531093,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 2,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6528571770",
-    "lat": 51.517945,
-    "lng": -0.1520853,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6528571771",
-    "lat": 51.5171535,
-    "lng": -0.1526218,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 1,
-    "fee": "yes"
-  },
-  {
-    "id": "node/6572562494",
-    "lat": 51.4986143,
-    "lng": -0.1763355,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 33,
-    "fee": "yes",
-    "tags": {
-      "covered": "yes"
-    }
-  },
-  {
-    "id": "node/6638609814",
-    "lat": 51.5171554,
-    "lng": -0.1649041,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 9,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6738357089",
-    "lat": 51.4980119,
-    "lng": -0.1765998,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6779395691",
-    "lat": 51.5006666,
-    "lng": -0.1536235,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/6794179132",
-    "lat": 51.51005,
-    "lng": -0.1467735,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6816967486",
-    "lat": 51.4988012,
-    "lng": -0.172064,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 18,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6831648487",
-    "lat": 51.4905191,
-    "lng": -0.1554063,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6877559409",
-    "lat": 51.4971348,
-    "lng": -0.1495533,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 40,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6877559418",
-    "lat": 51.4974742,
-    "lng": -0.1495954,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 15,
-    "fee": "yes"
-  },
-  {
-    "id": "node/6898244685",
-    "lat": 51.4907186,
-    "lng": -0.1505866,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6898244690",
-    "lat": 51.495715,
-    "lng": -0.1265577,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 40,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6900063289",
-    "lat": 51.5121209,
-    "lng": -0.1416551,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/6900063296",
-    "lat": 51.5092231,
-    "lng": -0.1446233,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6900063302",
-    "lat": 51.5083111,
-    "lng": -0.1435189,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6953509218",
-    "lat": 51.514543,
-    "lng": -0.1813241,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6957504432",
-    "lat": 51.5115857,
-    "lng": -0.1367506,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6957504435",
-    "lat": 51.5132971,
-    "lng": -0.1379475,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6957504436",
-    "lat": 51.5119276,
-    "lng": -0.1371017,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes"
-  },
-  {
-    "id": "node/6996410285",
-    "lat": 51.5134123,
-    "lng": -0.1295627,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6996410385",
-    "lat": 51.5148812,
-    "lng": -0.1324355,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 30,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6996410386",
-    "lat": 51.5154672,
-    "lng": -0.1328439,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 15,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/6997022987",
-    "lat": 51.5156963,
-    "lng": -0.1319879,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/7098262887",
-    "lat": 51.5015827,
-    "lng": -0.1560266,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/7098271390",
-    "lat": 51.510042,
-    "lng": -0.1319981,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/7549531085",
-    "lat": 51.5048423,
-    "lng": -0.1724396,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/7577518585",
-    "lat": 51.4954572,
-    "lng": -0.1493742,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/7650201188",
-    "lat": 51.4997533,
-    "lng": -0.1778029,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/7653422486",
-    "lat": 51.5016314,
-    "lng": -0.1682942,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/7723684185",
-    "lat": 51.4987184,
-    "lng": -0.1785358,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "yes"
-    }
-  },
-  {
-    "id": "node/7727081485",
-    "lat": 51.511586,
-    "lng": -0.1210292,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/7796549586",
-    "lat": 51.4945838,
-    "lng": -0.1473115,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/7796563285",
-    "lat": 51.4951021,
-    "lng": -0.1531944,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/7796563385",
-    "lat": 51.4947074,
-    "lng": -0.1526683,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/7823142885",
-    "lat": 51.4958648,
-    "lng": -0.155646,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/8145826350",
-    "lat": 51.5064397,
-    "lng": -0.1402737,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/8145826358",
-    "lat": 51.5067405,
-    "lng": -0.1405091,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/8592798266",
-    "lat": 51.5101329,
-    "lng": -0.1387862,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 9,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/10996184296",
-    "lat": 51.5111935,
-    "lng": -0.1139591,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/11703868469",
-    "lat": 51.5065487,
-    "lng": -0.1396971,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/12160832110",
-    "lat": 51.490105,
-    "lng": -0.1306622,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/12674404599",
-    "lat": 51.5151176,
-    "lng": -0.1315829,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 20,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/12724983574",
-    "lat": 51.5121848,
-    "lng": -0.1205879,
-    "borough": "Westminster",
-    "street": "Motorcycle parking",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/12953496735",
-    "lat": 51.5217738,
-    "lng": -0.147266,
-    "borough": "Westminster",
-    "street": "Motorcycle parking",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/13009412950",
-    "lat": 51.5146114,
-    "lng": -0.1357887,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 13,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/13009465916",
-    "lat": 51.5139294,
-    "lng": -0.1352404,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/13013950217",
-    "lat": 51.5174947,
-    "lng": -0.1377802,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 4,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/13015737262",
-    "lat": 51.5099385,
-    "lng": -0.1439235,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 31,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/13015750902",
-    "lat": 51.5095138,
-    "lng": -0.144963,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 6,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/13015758710",
-    "lat": 51.5078378,
-    "lng": -0.1439884,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/13753566111",
-    "lat": 51.5191856,
-    "lng": -0.1391262,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/13753570702",
-    "lat": 51.5193495,
-    "lng": -0.139986,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/13799723456",
-    "lat": 51.5196689,
-    "lng": -0.1396904,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "way/302690911",
-    "lat": 51.5134519,
-    "lng": -0.1436976,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "way/302690913",
-    "lat": 51.5134239,
-    "lng": -0.1437854,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "way/302690914",
-    "lat": 51.5133764,
-    "lng": -0.14404,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "way/350390834",
-    "lat": 51.5054977,
-    "lng": -0.1399949,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "way/478686281",
-    "lat": 51.513936,
-    "lng": -0.1366038,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 10,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "way/999575387",
-    "lat": 51.5217914,
-    "lng": -0.1748404,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 16,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "way/1479459237",
-    "lat": 51.5141991,
-    "lng": -0.1329035,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "way/1481266566",
-    "lat": 51.5127896,
-    "lng": -0.1550048,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 8,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "way/1481266570",
-    "lat": 51.5126964,
-    "lng": -0.1551262,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 12,
-    "fee": "yes",
-    "tags": {
-      "covered": "no"
-    }
-  },
-  {
-    "id": "node/13753611897",
-    "lat": 51.5359812,
-    "lng": -0.0266005,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 3,
     "fee": "no"
   },
   {
-    "id": "node/13753656701",
-    "lat": 51.5379235,
-    "lng": -0.0212237,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 5,
-    "fee": "no"
-  },
-  {
-    "id": "node/13753656805",
-    "lat": 51.5208669,
-    "lng": -0.0774109,
-    "borough": "Tower Hamlets",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": 7,
-    "fee": "no"
-  },
-  {
-    "id": "node/3742182677",
-    "lat": 51.531803,
-    "lng": -0.182183,
-    "borough": "Westminster",
+    "id": "node/9583998716",
+    "lat": 51.4617408,
+    "lng": -0.205251,
+    "borough": "Wandsworth",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "node/3742145000",
-    "lat": 51.5279374,
-    "lng": -0.2101735,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes"
-  },
-  {
-    "id": "way/477968027",
-    "lat": 51.5150217,
-    "lng": -0.1352104,
-    "borough": "Westminster",
-    "street": "Solo Motorcycle Parking Bay",
-    "capacity": null,
-    "fee": "yes",
+    "fee": "no",
     "tags": {
       "covered": "no"
     }
   },
   {
-    "id": "node/13753626698",
-    "lat": 51.5133289,
-    "lng": -0.0702365,
-    "borough": "Tower Hamlets",
-    "street": "Leman Street",
-    "capacity": 6,
-    "fee": "no"
+    "id": "node/11053620255",
+    "lat": 51.4721511,
+    "lng": -0.1668431,
+    "borough": "Wandsworth",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
   },
   {
-    "id": "node/13753656812",
-    "lat": 51.5214383,
-    "lng": -0.0558757,
-    "borough": "Tower Hamlets",
-    "street": "Cambridge Heath Road",
-    "capacity": 7,
+    "id": "node/13807247870",
+    "lat": 51.4739102,
+    "lng": -0.1387878,
+    "borough": "Wandsworth",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
     "fee": "no"
   },
   {
@@ -14169,6 +7182,18 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
     "fee": "no"
+  },
+  {
+    "id": "node/256366622",
+    "lat": 51.5292493,
+    "lng": -0.0838663,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
   },
   {
     "id": "node/260494398",
@@ -14216,6 +7241,30 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/377498323",
+    "lat": 51.5152572,
+    "lng": -0.0765117,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/385549573",
+    "lat": 51.5166209,
+    "lng": -0.1350032,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 16,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/412815445",
     "lat": 51.2374745,
     "lng": -0.5800264,
@@ -14246,6 +7295,18 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "node/577250901",
+    "lat": 51.5162857,
+    "lng": -0.143474,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 30,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/621751197",
     "lat": 50.8263942,
     "lng": -0.1428344,
@@ -14264,6 +7325,39 @@ const PARKING_DATA = [
     "borough": "United Kingdom",
     "street": "King Street motorcycle parking",
     "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/675734348",
+    "lat": 51.5113439,
+    "lng": -0.0776892,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/675734354",
+    "lat": 51.5137276,
+    "lng": -0.0709944,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/691084113",
+    "lat": 51.5161744,
+    "lng": -0.1407385,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 22,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -14590,21 +7684,12 @@ const PARKING_DATA = [
     }
   },
   {
-    "id": "node/849413386",
-    "lat": 52.6296069,
-    "lng": 1.2904757,
-    "borough": "United Kingdom",
-    "street": "Saint Giles Multistorey",
-    "capacity": 34,
-    "fee": "no"
-  },
-  {
     "id": "node/849413397",
     "lat": 52.6280667,
     "lng": 1.2916386,
     "borough": "United Kingdom",
     "street": "Bethel Street",
-    "capacity": 16,
+    "capacity": 15,
     "fee": "no",
     "tags": {
       "covered": "no",
@@ -14624,11 +7709,23 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/852122478",
+    "lat": 51.5171067,
+    "lng": -0.1532972,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/918060309",
     "lat": 52.6076105,
     "lng": 1.2507027,
     "borough": "United Kingdom",
-    "street": "Solo Motorcycle Parking Bay",
+    "street": "Waitrose Car Park",
     "capacity": 3,
     "fee": "no",
     "tags": {
@@ -14640,7 +7737,7 @@ const PARKING_DATA = [
     "lat": 52.6250596,
     "lng": 1.2406297,
     "borough": "United Kingdom",
-    "street": "Solo Motorcycle Parking Bay",
+    "street": "Sportspark",
     "capacity": 10,
     "fee": "no",
     "tags": {
@@ -14687,6 +7784,63 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "node/1198124689",
+    "lat": 51.5270094,
+    "lng": -0.1193573,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/1198124690",
+    "lat": 51.5274054,
+    "lng": -0.1269465,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 16,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/1226107899",
+    "lat": 51.5779943,
+    "lng": -0.3363443,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/1254235368",
+    "lat": 51.4974871,
+    "lng": -0.1293917,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/1261891682",
+    "lat": 51.5111684,
+    "lng": -0.1271168,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/1300335435",
     "lat": 52.9553885,
     "lng": -1.1436734,
@@ -14708,6 +7862,27 @@ const PARKING_DATA = [
     "fee": "no",
     "tags": {
       "note": "Motorcycle Parking in these bays is free of charge for an unlimited period of time. The bays are situated in the following streets"
+    }
+  },
+  {
+    "id": "node/1304809946",
+    "lat": 51.5195946,
+    "lng": -0.1226485,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/1330788615",
+    "lat": 51.5134517,
+    "lng": -0.1358794,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 14,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
     }
   },
   {
@@ -14849,6 +8024,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/1431889036",
+    "lat": 51.5125648,
+    "lng": -0.1347433,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/1433102258",
     "lat": 55.9173228,
     "lng": -3.3146523,
@@ -14906,6 +8093,39 @@ const PARKING_DATA = [
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 5,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/1570980421",
+    "lat": 51.5405481,
+    "lng": -0.2088258,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/1616149816",
+    "lat": 51.5147109,
+    "lng": -0.1218088,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 18,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/1637831618",
+    "lat": 51.5099276,
+    "lng": -0.1311504,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -14996,6 +8216,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/1700009647",
+    "lat": 51.5171329,
+    "lng": -0.1241094,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 11,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/1713308753",
     "lat": 52.4048332,
     "lng": -1.5136517,
@@ -15003,6 +8235,18 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
     "fee": "no"
+  },
+  {
+    "id": "node/1763198844",
+    "lat": 51.5243331,
+    "lng": -0.0841555,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
   },
   {
     "id": "node/1767884078",
@@ -15056,6 +8300,24 @@ const PARKING_DATA = [
     "id": "node/1767884116",
     "lat": 55.9775296,
     "lng": -3.2431666,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/1774445808",
+    "lat": 51.5260174,
+    "lng": -0.0820341,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/1776830863",
+    "lat": 51.5257132,
+    "lng": -0.0819181,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
@@ -15326,6 +8588,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/1933870074",
+    "lat": 51.5191159,
+    "lng": -0.1425068,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 18,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/1942852836",
     "lat": 51.7518826,
     "lng": -1.2149452,
@@ -15371,6 +8645,30 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/1958800786",
+    "lat": 51.5163543,
+    "lng": -0.1148505,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/2069574545",
+    "lat": 51.5104642,
+    "lng": -0.1242247,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 14,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/2075991719",
     "lat": 51.401946,
     "lng": -1.321872,
@@ -15395,6 +8693,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/2194928209",
+    "lat": 51.4924062,
+    "lng": -0.2553489,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/2202428184",
     "lat": 52.9551814,
     "lng": -1.153978,
@@ -15402,6 +8712,45 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 5,
     "fee": "no"
+  },
+  {
+    "id": "node/2272518816",
+    "lat": 51.5136314,
+    "lng": -0.1499722,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/2272756863",
+    "lat": 51.5148858,
+    "lng": -0.1514702,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/2305462649",
+    "lat": 51.5157482,
+    "lng": -0.1568241,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 15,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/2305470395",
+    "lat": 51.5150121,
+    "lng": -0.15702,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
   },
   {
     "id": "node/2326499383",
@@ -15476,6 +8825,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/2344565974",
+    "lat": 51.5337909,
+    "lng": -0.142195,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/2399159873",
     "lat": 53.3812292,
     "lng": -1.472983,
@@ -15486,6 +8847,15 @@ const PARKING_DATA = [
     "tags": {
       "covered": "no"
     }
+  },
+  {
+    "id": "node/2472548909",
+    "lat": 51.5441936,
+    "lng": -0.1963635,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
   },
   {
     "id": "node/2493103481",
@@ -15509,6 +8879,54 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "node/2502516622",
+    "lat": 51.5174876,
+    "lng": -0.0951594,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 128,
+    "fee": "no",
+    "tags": {
+      "covered": "yes"
+    }
+  },
+  {
+    "id": "node/2502519440",
+    "lat": 51.5118466,
+    "lng": -0.0999938,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "yes"
+    }
+  },
+  {
+    "id": "node/2502532390",
+    "lat": 51.5088229,
+    "lng": -0.0801535,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 30,
+    "fee": "no",
+    "tags": {
+      "covered": "yes"
+    }
+  },
+  {
+    "id": "node/2502545041",
+    "lat": 51.5103034,
+    "lng": -0.0732217,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "yes"
+    }
+  },
+  {
     "id": "node/2511704412",
     "lat": 50.8334301,
     "lng": -0.78615,
@@ -15521,9 +8939,30 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/2534126579",
+    "lat": 51.5817513,
+    "lng": -0.3343146,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/2536463205",
     "lat": 52.0591083,
     "lng": 1.1556209,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/2545230434",
+    "lat": 51.5168298,
+    "lng": -0.0819058,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
@@ -15549,6 +8988,15 @@ const PARKING_DATA = [
     "tags": {
       "covered": "no"
     }
+  },
+  {
+    "id": "node/2642878643",
+    "lat": 51.5154683,
+    "lng": -0.0880355,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
   },
   {
     "id": "node/2659541519",
@@ -16361,6 +9809,42 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "node/2784682640",
+    "lat": 51.5130507,
+    "lng": -0.1374412,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/2787909424",
+    "lat": 51.5138696,
+    "lng": -0.1346828,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/2877480494",
+    "lat": 51.5142184,
+    "lng": -0.1329484,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/2913292642",
     "lat": 52.633251,
     "lng": -1.1343078,
@@ -16376,6 +9860,18 @@ const PARKING_DATA = [
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 22,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3012088859",
+    "lat": 51.5240717,
+    "lng": -0.1404191,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -16415,6 +9911,30 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/3050443216",
+    "lat": 51.527401,
+    "lng": -0.0809494,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3050443231",
+    "lat": 51.5280274,
+    "lng": -0.0809382,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 2,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/3190504973",
     "lat": 52.20117,
     "lng": 0.1302635,
@@ -16424,6 +9944,18 @@ const PARKING_DATA = [
     "fee": "no",
     "tags": {
       "covered": "yes"
+    }
+  },
+  {
+    "id": "node/3192293277",
+    "lat": 51.5080333,
+    "lng": -0.1409566,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
     }
   },
   {
@@ -16565,12 +10097,81 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/3454789695",
+    "lat": 51.5132602,
+    "lng": -0.1451151,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3516406605",
+    "lat": 51.518765,
+    "lng": -0.1442848,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3521406623",
+    "lat": 51.5189773,
+    "lng": -0.1419937,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3524025828",
+    "lat": 51.5178956,
+    "lng": -0.139,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 9,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3527305245",
+    "lat": 51.519414,
+    "lng": -0.1363767,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/3542170060",
     "lat": 52.2037974,
     "lng": 0.1184703,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 5,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3548899659",
+    "lat": 51.5196516,
+    "lng": -0.1343264,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -16584,6 +10185,18 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
     "fee": "no"
+  },
+  {
+    "id": "node/3561275551",
+    "lat": 51.5127935,
+    "lng": -0.1550447,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
   },
   {
     "id": "node/3574816804",
@@ -16607,6 +10220,15 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/3615938882",
+    "lat": 51.5166955,
+    "lng": -0.1756128,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "node/3643912612",
     "lat": 50.9884247,
     "lng": -1.4977065,
@@ -16619,12 +10241,1146 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/3651115230",
+    "lat": 51.5253686,
+    "lng": -0.1782094,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/3700821302",
     "lat": 57.1615635,
     "lng": -2.1114201,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 2,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3706490528",
+    "lat": 51.5158836,
+    "lng": -0.0777791,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3740824137",
+    "lat": 51.5248911,
+    "lng": -0.1882251,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3740829888",
+    "lat": 51.5241794,
+    "lng": -0.1822337,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3740829889",
+    "lat": 51.5246151,
+    "lng": -0.1795946,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3740831112",
+    "lat": 51.5205071,
+    "lng": -0.1758469,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3740831114",
+    "lat": 51.5240605,
+    "lng": -0.1785206,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3740831144",
+    "lat": 51.5271231,
+    "lng": -0.1826562,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3740837347",
+    "lat": 51.5244915,
+    "lng": -0.1851444,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3740838764",
+    "lat": 51.5245488,
+    "lng": -0.1904225,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 15,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3740838765",
+    "lat": 51.5260634,
+    "lng": -0.1873647,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3740838766",
+    "lat": 51.5276017,
+    "lng": -0.1901992,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3740839724",
+    "lat": 51.5241718,
+    "lng": -0.1913995,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3740841209",
+    "lat": 51.523607,
+    "lng": -0.1944709,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3740849622",
+    "lat": 51.5229282,
+    "lng": -0.2009683,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3740849623",
+    "lat": 51.5247665,
+    "lng": -0.2044571,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3740849624",
+    "lat": 51.525064,
+    "lng": -0.1962444,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3740849725",
+    "lat": 51.5252835,
+    "lng": -0.204204,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3740890127",
+    "lat": 51.5298413,
+    "lng": -0.2203923,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742117630",
+    "lat": 51.5293578,
+    "lng": -0.2166451,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742117631",
+    "lat": 51.5309396,
+    "lng": -0.2144747,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742117633",
+    "lat": 51.5310766,
+    "lng": -0.2138836,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742144996",
+    "lat": 51.5266916,
+    "lng": -0.2078459,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 3,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742144997",
+    "lat": 51.526758,
+    "lng": -0.2071339,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742144998",
+    "lat": 51.5274203,
+    "lng": -0.2136625,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742144999",
+    "lat": 51.5277049,
+    "lng": -0.2078246,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742145001",
+    "lat": 51.5281078,
+    "lng": -0.2063772,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742145002",
+    "lat": 51.5300331,
+    "lng": -0.2111427,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742145003",
+    "lat": 51.5304512,
+    "lng": -0.2115828,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742145005",
+    "lat": 51.5321084,
+    "lng": -0.2099681,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742145006",
+    "lat": 51.5322208,
+    "lng": -0.2027194,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "yes"
+    }
+  },
+  {
+    "id": "node/3742145007",
+    "lat": 51.5324132,
+    "lng": -0.203743,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742145008",
+    "lat": 51.5329585,
+    "lng": -0.2059318,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742145009",
+    "lat": 51.5334573,
+    "lng": -0.2062729,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742149829",
+    "lat": 51.5290089,
+    "lng": -0.2042946,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742149830",
+    "lat": 51.5310011,
+    "lng": -0.2039638,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742149831",
+    "lat": 51.5320357,
+    "lng": -0.202265,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742171855",
+    "lat": 51.5246798,
+    "lng": -0.201061,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742171856",
+    "lat": 51.526281,
+    "lng": -0.200653,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742171857",
+    "lat": 51.5264482,
+    "lng": -0.2014794,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742171858",
+    "lat": 51.5272362,
+    "lng": -0.2038638,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742171859",
+    "lat": 51.5278823,
+    "lng": -0.2026105,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742171860",
+    "lat": 51.5279778,
+    "lng": -0.2014086,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742171861",
+    "lat": 51.5287621,
+    "lng": -0.2022999,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742171862",
+    "lat": 51.52933,
+    "lng": -0.1987192,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742171863",
+    "lat": 51.5303876,
+    "lng": -0.1987743,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742171864",
+    "lat": 51.5308472,
+    "lng": -0.1997973,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742178321",
+    "lat": 51.5258549,
+    "lng": -0.1977551,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742178322",
+    "lat": 51.5269737,
+    "lng": -0.1971334,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742178323",
+    "lat": 51.5278082,
+    "lng": -0.1945561,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742178324",
+    "lat": 51.5281496,
+    "lng": -0.1983191,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742178425",
+    "lat": 51.528359,
+    "lng": -0.1916032,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742178426",
+    "lat": 51.5313035,
+    "lng": -0.1864013,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742182678",
+    "lat": 51.536362,
+    "lng": -0.1935466,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 2,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742197866",
+    "lat": 51.5219263,
+    "lng": -0.0637035,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742197867",
+    "lat": 51.5220342,
+    "lng": -0.0646847,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742197868",
+    "lat": 51.5230476,
+    "lng": -0.0422895,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742197869",
+    "lat": 51.523862,
+    "lng": -0.0547855,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742197870",
+    "lat": 51.5260653,
+    "lng": -0.0635477,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742197871",
+    "lat": 51.5280009,
+    "lng": -0.0514494,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742197872",
+    "lat": 51.5306543,
+    "lng": -0.0572287,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742197873",
+    "lat": 51.5321535,
+    "lng": -0.0627259,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742197874",
+    "lat": 51.5336862,
+    "lng": -0.0573765,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742197875",
+    "lat": 51.5345253,
+    "lng": -0.0557998,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742218659",
+    "lat": 51.5169626,
+    "lng": -0.0726658,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742218660",
+    "lat": 51.5215355,
+    "lng": -0.0717116,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742218661",
+    "lat": 51.5232929,
+    "lng": -0.0697906,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742218662",
+    "lat": 51.5243157,
+    "lng": -0.0760051,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 15,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742218663",
+    "lat": 51.524716,
+    "lng": -0.0758012,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742218664",
+    "lat": 51.5281484,
+    "lng": -0.0741936,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3742225840",
+    "lat": 51.52924,
+    "lng": -0.0779734,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742225841",
+    "lat": 51.5295079,
+    "lng": -0.0700294,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3742225842",
+    "lat": 51.5305284,
+    "lng": -0.0714844,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3748785048",
+    "lat": 51.5111309,
+    "lng": -0.18606,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3748785049",
+    "lat": 51.5111353,
+    "lng": -0.1860199,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3748785050",
+    "lat": 51.5123188,
+    "lng": -0.1806958,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3748785051",
+    "lat": 51.5124014,
+    "lng": -0.1802518,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3748785052",
+    "lat": 51.5124131,
+    "lng": -0.1823927,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3748785053",
+    "lat": 51.5138846,
+    "lng": -0.185851,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3748785054",
+    "lat": 51.5138116,
+    "lng": -0.1711335,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 3,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3748785055",
+    "lat": 51.513904,
+    "lng": -0.163106,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3748785056",
+    "lat": 51.5141755,
+    "lng": -0.1829363,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 2,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3748785057",
+    "lat": 51.514185,
+    "lng": -0.180808,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3748785058",
+    "lat": 51.5145823,
+    "lng": -0.1743227,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 14,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3748785060",
+    "lat": 51.5156243,
+    "lng": -0.1828765,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3748785061",
+    "lat": 51.515415,
+    "lng": -0.1648955,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3748785062",
+    "lat": 51.5157419,
+    "lng": -0.1664524,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3748785063",
+    "lat": 51.5158388,
+    "lng": -0.1772205,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3748785065",
+    "lat": 51.516753,
+    "lng": -0.1657995,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3748785066",
+    "lat": 51.5173823,
+    "lng": -0.1862308,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3748785067",
+    "lat": 51.5177503,
+    "lng": -0.1739743,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3748785068",
+    "lat": 51.5179462,
+    "lng": -0.1929563,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3748785069",
+    "lat": 51.5181481,
+    "lng": -0.1918094,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3748785070",
+    "lat": 51.5185469,
+    "lng": -0.1944736,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3748785071",
+    "lat": 51.5188075,
+    "lng": -0.168927,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3748785072",
+    "lat": 51.5189059,
+    "lng": -0.1916104,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3748785073",
+    "lat": 51.5189278,
+    "lng": -0.1773769,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3748785074",
+    "lat": 51.5191459,
+    "lng": -0.1941081,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3748785075",
+    "lat": 51.519567,
+    "lng": -0.172069,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 16,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3750117034",
+    "lat": 51.5120217,
+    "lng": -0.1922375,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3750117035",
+    "lat": 51.5121751,
+    "lng": -0.1886548,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3750117036",
+    "lat": 51.5127787,
+    "lng": -0.1933973,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3750117037",
+    "lat": 51.5137063,
+    "lng": -0.1895901,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3750117039",
+    "lat": 51.5139669,
+    "lng": -0.1877251,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3750117041",
+    "lat": 51.5146344,
+    "lng": -0.194868,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3750117042",
+    "lat": 51.5147032,
+    "lng": -0.1907751,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3750117043",
+    "lat": 51.5147739,
+    "lng": -0.1937594,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3750117045",
+    "lat": 51.5157883,
+    "lng": -0.1894128,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3750117046",
+    "lat": 51.5169737,
+    "lng": -0.1907484,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -16643,12 +11399,1734 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/3777197512",
+    "lat": 51.5122331,
+    "lng": -0.0681731,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3777197513",
+    "lat": 51.5124043,
+    "lng": -0.046718,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3777197514",
+    "lat": 51.5128269,
+    "lng": -0.0535885,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3777197515",
+    "lat": 51.5149771,
+    "lng": -0.0530998,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3777197516",
+    "lat": 51.5151696,
+    "lng": -0.0651979,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3777197517",
+    "lat": 51.515412,
+    "lng": -0.0586089,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3777197518",
+    "lat": 51.5183541,
+    "lng": -0.0654116,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3777204656",
+    "lat": 51.5041214,
+    "lng": -0.0598632,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 2,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3777208357",
+    "lat": 51.5069194,
+    "lng": -0.0525145,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3777208358",
+    "lat": 51.508723,
+    "lng": -0.0633747,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3783852524",
+    "lat": 51.5034822,
+    "lng": -0.0617264,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3783852525",
+    "lat": 51.5050172,
+    "lng": -0.0690369,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3783943321",
+    "lat": 51.5149939,
+    "lng": -0.0727653,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 15,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3783943324",
+    "lat": 51.5203703,
+    "lng": -0.0784706,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3784194486",
+    "lat": 51.5097626,
+    "lng": -0.084911,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3784194487",
+    "lat": 51.509794,
+    "lng": -0.0810605,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3784194488",
+    "lat": 51.5098757,
+    "lng": -0.0782069,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3784194489",
+    "lat": 51.5102739,
+    "lng": -0.0791882,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no"
+  },
+  {
+    "id": "node/3784194490",
+    "lat": 51.5104502,
+    "lng": -0.0844451,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3784194491",
+    "lat": 51.5105594,
+    "lng": -0.0753826,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "yes"
+    }
+  },
+  {
+    "id": "node/3784194492",
+    "lat": 51.510654,
+    "lng": -0.0786077,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3784194493",
+    "lat": 51.5110586,
+    "lng": -0.0814268,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3784194494",
+    "lat": 51.5114812,
+    "lng": -0.0796524,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3784194495",
+    "lat": 51.5117553,
+    "lng": -0.0775442,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3784194497",
+    "lat": 51.5137021,
+    "lng": -0.0814339,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3784194498",
+    "lat": 51.5139305,
+    "lng": -0.078943,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3784250434",
+    "lat": 51.517566,
+    "lng": -0.0850216,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 15,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3784250440",
+    "lat": 51.5210794,
+    "lng": -0.0834882,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3784250443",
+    "lat": 51.5218113,
+    "lng": -0.0833341,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3785507254",
+    "lat": 51.518097,
+    "lng": -0.0871828,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3785509157",
+    "lat": 51.5221782,
+    "lng": -0.0946296,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3785509725",
+    "lat": 51.5187171,
+    "lng": -0.0905869,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3785538137",
+    "lat": 51.5141542,
+    "lng": -0.0913954,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3785538138",
+    "lat": 51.514616,
+    "lng": -0.0955293,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3785538139",
+    "lat": 51.5147286,
+    "lng": -0.0906757,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3785538140",
+    "lat": 51.5148753,
+    "lng": -0.0925431,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3785538141",
+    "lat": 51.5153051,
+    "lng": -0.0953577,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3785538142",
+    "lat": 51.5159191,
+    "lng": -0.0955848,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3785538143",
+    "lat": 51.5162872,
+    "lng": -0.0942667,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3785601097",
+    "lat": 51.4999416,
+    "lng": -0.0185247,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3785601098",
+    "lat": 51.5106317,
+    "lng": -0.0888634,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3785601099",
+    "lat": 51.5110214,
+    "lng": -0.0918692,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 18,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3785601100",
+    "lat": 51.5110178,
+    "lng": -0.0968913,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3785601102",
+    "lat": 51.5128233,
+    "lng": -0.0950139,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3785601104",
+    "lat": 51.5154724,
+    "lng": -0.1047036,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3785601105",
+    "lat": 51.5168895,
+    "lng": -0.1048452,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3785633051",
+    "lat": 51.5246915,
+    "lng": -0.0336685,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3785650121",
+    "lat": 51.5088848,
+    "lng": -0.0078039,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3785650122",
+    "lat": 51.5089731,
+    "lng": -0.0170967,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3785651297",
+    "lat": 51.5319147,
+    "lng": -0.0360959,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3785651313",
+    "lat": 51.5294831,
+    "lng": -0.0314202,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "yes"
+    }
+  },
+  {
+    "id": "node/3786978411",
+    "lat": 51.5450856,
+    "lng": -0.0761785,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3786986594",
+    "lat": 51.5174637,
+    "lng": -0.1036191,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3786986595",
+    "lat": 51.518524,
+    "lng": -0.1016898,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3786986596",
+    "lat": 51.5188683,
+    "lng": -0.0988365,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3787002107",
+    "lat": 51.5116534,
+    "lng": -0.1080324,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3787002108",
+    "lat": 51.512401,
+    "lng": -0.106827,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3787002109",
+    "lat": 51.512405,
+    "lng": -0.1062237,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3787002110",
+    "lat": 51.5125183,
+    "lng": -0.1083053,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3787002111",
+    "lat": 51.5125471,
+    "lng": -0.1065643,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3787002112",
+    "lat": 51.5128679,
+    "lng": -0.1058937,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3787040019",
+    "lat": 51.506876,
+    "lng": -0.1242564,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3787040020",
+    "lat": 51.5087109,
+    "lng": -0.1223403,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3787040021",
+    "lat": 51.5090697,
+    "lng": -0.1215248,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "yes"
+    }
+  },
+  {
+    "id": "node/3787040022",
+    "lat": 51.5104022,
+    "lng": -0.1193648,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3787040023",
+    "lat": 51.5111118,
+    "lng": -0.114619,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3787040024",
+    "lat": 51.5113608,
+    "lng": -0.1132666,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3787040026",
+    "lat": 51.5121451,
+    "lng": -0.1172474,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3787040027",
+    "lat": 51.5122311,
+    "lng": -0.1141367,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3787080565",
+    "lat": 51.499328,
+    "lng": -0.1333284,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3787080566",
+    "lat": 51.4996834,
+    "lng": -0.1336381,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3787080567",
+    "lat": 51.4997541,
+    "lng": -0.1318685,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3787080568",
+    "lat": 51.4998231,
+    "lng": -0.1326371,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 16,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3787080569",
+    "lat": 51.4998313,
+    "lng": -0.1306003,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3787080570",
+    "lat": 51.5002502,
+    "lng": -0.1318954,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3787098831",
+    "lat": 51.497098,
+    "lng": -0.1450183,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3787098832",
+    "lat": 51.4973732,
+    "lng": -0.146631,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3787098833",
+    "lat": 51.4980603,
+    "lng": -0.1397427,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3787098834",
+    "lat": 51.4982516,
+    "lng": -0.1429836,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3787098835",
+    "lat": 51.4983686,
+    "lng": -0.1401751,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3787098836",
+    "lat": 51.4985272,
+    "lng": -0.1409618,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3787098837",
+    "lat": 51.4986057,
+    "lng": -0.1427582,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3787098838",
+    "lat": 51.4986983,
+    "lng": -0.1417392,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
     "id": "node/3801381195",
     "lat": 51.4769255,
     "lng": -2.6252614,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3830580700",
+    "lat": 51.5152922,
+    "lng": -0.1056667,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3830580701",
+    "lat": 51.5153039,
+    "lng": -0.1092592,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 9,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3830580703",
+    "lat": 51.5165891,
+    "lng": -0.1075912,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3830580704",
+    "lat": 51.516877,
+    "lng": -0.1073332,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3830580705",
+    "lat": 51.5170184,
+    "lng": -0.1110072,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3830580706",
+    "lat": 51.5171068,
+    "lng": -0.1124792,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3830580707",
+    "lat": 51.5173175,
+    "lng": -0.109089,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3830580708",
+    "lat": 51.517385,
+    "lng": -0.1118997,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3830580709",
+    "lat": 51.517885,
+    "lng": -0.1094971,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 30,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831143366",
+    "lat": 51.5147434,
+    "lng": -0.114882,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831143367",
+    "lat": 51.5148946,
+    "lng": -0.1153099,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831143368",
+    "lat": 51.5149584,
+    "lng": -0.1153534,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831143369",
+    "lat": 51.5149981,
+    "lng": -0.1122903,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831143370",
+    "lat": 51.5151112,
+    "lng": -0.115272,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3831143371",
+    "lat": 51.5162578,
+    "lng": -0.1183033,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 13,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831143372",
+    "lat": 51.516904,
+    "lng": -0.1188849,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831143373",
+    "lat": 51.5171701,
+    "lng": -0.1175494,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831143374",
+    "lat": 51.5188756,
+    "lng": -0.1192946,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831143375",
+    "lat": 51.5189483,
+    "lng": -0.1161024,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 2,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831143376",
+    "lat": 51.5191698,
+    "lng": -0.1147473,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831143377",
+    "lat": 51.5191962,
+    "lng": -0.1195348,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831143378",
+    "lat": 51.5192673,
+    "lng": -0.1182243,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 3,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831143379",
+    "lat": 51.5194768,
+    "lng": -0.1183555,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831143380",
+    "lat": 51.5197304,
+    "lng": -0.1118781,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3831143381",
+    "lat": 51.5205123,
+    "lng": -0.1154959,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831143382",
+    "lat": 51.5205942,
+    "lng": -0.1087529,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3831143383",
+    "lat": 51.5207524,
+    "lng": -0.1123469,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3831143384",
+    "lat": 51.5212442,
+    "lng": -0.1102004,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831181969",
+    "lat": 51.5199773,
+    "lng": -0.1073446,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831181970",
+    "lat": 51.5199816,
+    "lng": -0.1072661,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831181971",
+    "lat": 51.5206685,
+    "lng": -0.108319,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831181972",
+    "lat": 51.5209701,
+    "lng": -0.1069104,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831181973",
+    "lat": 51.5215304,
+    "lng": -0.1069277,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3831181974",
+    "lat": 51.5216966,
+    "lng": -0.1078238,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3833205133",
+    "lat": 51.5293422,
+    "lng": -0.1162129,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3833205134",
+    "lat": 51.5300962,
+    "lng": -0.1191519,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 3,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834448769",
+    "lat": 51.5233253,
+    "lng": -0.1125565,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834448771",
+    "lat": 51.5235244,
+    "lng": -0.1147308,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834448773",
+    "lat": 51.5286895,
+    "lng": -0.116735,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774284",
+    "lat": 51.5228778,
+    "lng": -0.1248341,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774285",
+    "lat": 51.5230332,
+    "lng": -0.121967,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774286",
+    "lat": 51.5234152,
+    "lng": -0.1234707,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774287",
+    "lat": 51.5236957,
+    "lng": -0.1209098,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774288",
+    "lat": 51.5243901,
+    "lng": -0.1259889,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3834774289",
+    "lat": 51.5246964,
+    "lng": -0.1177685,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774290",
+    "lat": 51.5249428,
+    "lng": -0.1216372,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774291",
+    "lat": 51.5255052,
+    "lng": -0.1230769,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774292",
+    "lat": 51.5258127,
+    "lng": -0.1184447,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774293",
+    "lat": 51.5261737,
+    "lng": -0.1277146,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774294",
+    "lat": 51.5266384,
+    "lng": -0.124771,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774295",
+    "lat": 51.5269337,
+    "lng": -0.1289743,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774296",
+    "lat": 51.5269789,
+    "lng": -0.1284852,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774297",
+    "lat": 51.5276868,
+    "lng": -0.1280255,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774298",
+    "lat": 51.5278388,
+    "lng": -0.1226449,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774299",
+    "lat": 51.5279278,
+    "lng": -0.1221029,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774300",
+    "lat": 51.5279297,
+    "lng": -0.1211246,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774301",
+    "lat": 51.5280688,
+    "lng": -0.1271258,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774302",
+    "lat": 51.5282459,
+    "lng": -0.1265129,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774303",
+    "lat": 51.5286555,
+    "lng": -0.1208981,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774304",
+    "lat": 51.5290052,
+    "lng": -0.1247727,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3834774305",
+    "lat": 51.5291715,
+    "lng": -0.1236991,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 15,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774306",
+    "lat": 51.5293778,
+    "lng": -0.1225762,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3834774307",
+    "lat": 51.5294306,
+    "lng": -0.1222524,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774308",
+    "lat": 51.5300737,
+    "lng": -0.1228851,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834774309",
+    "lat": 51.5300951,
+    "lng": -0.1209866,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834790771",
+    "lat": 51.5217474,
+    "lng": -0.1160564,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834790772",
+    "lat": 51.5219633,
+    "lng": -0.1153264,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834790773",
+    "lat": 51.5219619,
+    "lng": -0.1151713,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834790774",
+    "lat": 51.5228031,
+    "lng": -0.1154848,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834790775",
+    "lat": 51.5229568,
+    "lng": -0.1161475,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3834790776",
+    "lat": 51.5238383,
+    "lng": -0.1168348,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -16665,6 +13143,69 @@ const PARKING_DATA = [
     "tags": {
       "covered": "yes"
     }
+  },
+  {
+    "id": "node/3860641085",
+    "lat": 51.5096858,
+    "lng": -0.1268247,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3860641466",
+    "lat": 51.5100464,
+    "lng": -0.1269695,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3876173724",
+    "lat": 51.5108414,
+    "lng": -0.1377686,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3876177714",
+    "lat": 51.5110865,
+    "lng": -0.1380665,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3876296557",
+    "lat": 51.5108585,
+    "lng": -0.136693,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3876316095",
+    "lat": 51.5148292,
+    "lng": -0.1514511,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
   },
   {
     "id": "node/3882086284",
@@ -16703,6 +13244,864 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/3904746767",
+    "lat": 51.5209053,
+    "lng": -0.1221435,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3904746768",
+    "lat": 51.5215666,
+    "lng": -0.1219943,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 9,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3904746769",
+    "lat": 51.522059,
+    "lng": -0.1230907,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 3,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3904818241",
+    "lat": 51.536037,
+    "lng": -0.1870101,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3905021543",
+    "lat": 51.5324036,
+    "lng": -0.1812319,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3905037119",
+    "lat": 51.5316877,
+    "lng": -0.1791686,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3905049681",
+    "lat": 51.5411027,
+    "lng": -0.1791419,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3905133679",
+    "lat": 51.5279712,
+    "lng": -0.1766958,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3905165720",
+    "lat": 51.5286165,
+    "lng": -0.1695283,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3905165721",
+    "lat": 51.5308817,
+    "lng": -0.1718627,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3905232123",
+    "lat": 51.5205689,
+    "lng": -0.1676928,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3905232124",
+    "lat": 51.5210428,
+    "lng": -0.1692583,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3905232126",
+    "lat": 51.5233984,
+    "lng": -0.170021,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3905232127",
+    "lat": 51.5239431,
+    "lng": -0.1738109,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 1,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906127287",
+    "lat": 51.5224313,
+    "lng": -0.1622538,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906127288",
+    "lat": 51.5228901,
+    "lng": -0.1616856,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906127289",
+    "lat": 51.5231223,
+    "lng": -0.1646595,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906127291",
+    "lat": 51.5234912,
+    "lng": -0.1612487,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 9,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906127292",
+    "lat": 51.5235124,
+    "lng": -0.161107,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906127293",
+    "lat": 51.5249818,
+    "lng": -0.1628026,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 3,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906176887",
+    "lat": 51.5162069,
+    "lng": -0.1629024,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3906176888",
+    "lat": 51.516736,
+    "lng": -0.1589309,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906176889",
+    "lat": 51.5169362,
+    "lng": -0.1649197,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 3,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906176890",
+    "lat": 51.5180238,
+    "lng": -0.1659176,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906176891",
+    "lat": 51.5185868,
+    "lng": -0.1612151,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906176892",
+    "lat": 51.5187383,
+    "lng": -0.1645092,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906176893",
+    "lat": 51.5188456,
+    "lng": -0.15965,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3906176894",
+    "lat": 51.5190652,
+    "lng": -0.1632341,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906176895",
+    "lat": 51.5193018,
+    "lng": -0.165611,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906176896",
+    "lat": 51.5196694,
+    "lng": -0.1635177,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906176897",
+    "lat": 51.5197407,
+    "lng": -0.1599842,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906176898",
+    "lat": 51.5209862,
+    "lng": -0.160839,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906199405",
+    "lat": 51.5167109,
+    "lng": -0.1562911,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3906199406",
+    "lat": 51.5190729,
+    "lng": -0.1575983,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3906199407",
+    "lat": 51.5192426,
+    "lng": -0.1574404,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3906199408",
+    "lat": 51.5200332,
+    "lng": -0.1571559,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 15,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906199409",
+    "lat": 51.5211692,
+    "lng": -0.1592695,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 3,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906218227",
+    "lat": 51.5212255,
+    "lng": -0.1538776,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906218228",
+    "lat": 51.521478,
+    "lng": -0.1570229,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906218229",
+    "lat": 51.5224198,
+    "lng": -0.1542395,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906430130",
+    "lat": 51.5159051,
+    "lng": -0.1516296,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906430131",
+    "lat": 51.5164098,
+    "lng": -0.1530003,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906430132",
+    "lat": 51.5167126,
+    "lng": -0.1520888,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906430133",
+    "lat": 51.5169734,
+    "lng": -0.153109,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 1,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906430134",
+    "lat": 51.5170795,
+    "lng": -0.1524953,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3906430135",
+    "lat": 51.5184742,
+    "lng": -0.1551734,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3906430136",
+    "lat": 51.5194693,
+    "lng": -0.1559792,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 15,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906430138",
+    "lat": 51.5197213,
+    "lng": -0.1545472,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906430139",
+    "lat": 51.5200488,
+    "lng": -0.1559608,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3906494501",
+    "lat": 51.5212092,
+    "lng": -0.1505606,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906494502",
+    "lat": 51.5213957,
+    "lng": -0.1493437,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906494503",
+    "lat": 51.5224983,
+    "lng": -0.1460661,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906494504",
+    "lat": 51.5225083,
+    "lng": -0.1459372,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906494505",
+    "lat": 51.5227971,
+    "lng": -0.1494123,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3906500806",
+    "lat": 51.5222605,
+    "lng": -0.1447034,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906862978",
+    "lat": 51.5190765,
+    "lng": -0.1489568,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906862979",
+    "lat": 51.5193907,
+    "lng": -0.1498872,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3906862980",
+    "lat": 51.519562,
+    "lng": -0.1503602,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3906862981",
+    "lat": 51.5195914,
+    "lng": -0.1471931,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906862983",
+    "lat": 51.5199561,
+    "lng": -0.1474762,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906862984",
+    "lat": 51.5200383,
+    "lng": -0.1502493,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3906862986",
+    "lat": 51.5213455,
+    "lng": -0.1439389,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906862987",
+    "lat": 51.5218001,
+    "lng": -0.1435574,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906990551",
+    "lat": 51.5179102,
+    "lng": -0.1499029,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906990553",
+    "lat": 51.5187715,
+    "lng": -0.1427456,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 16,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906990554",
+    "lat": 51.5188343,
+    "lng": -0.142735,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906990555",
+    "lat": 51.5189759,
+    "lng": -0.1444725,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906990556",
+    "lat": 51.519117,
+    "lng": -0.1428697,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3906992857",
+    "lat": 51.519535,
+    "lng": -0.1447807,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3907004616",
+    "lat": 51.5155076,
+    "lng": -0.1468175,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3907004617",
+    "lat": 51.5155119,
+    "lng": -0.1473,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3907004618",
+    "lat": 51.5155557,
+    "lng": -0.1470518,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3907004619",
+    "lat": 51.5161893,
+    "lng": -0.1486559,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3907004620",
+    "lat": 51.5167196,
+    "lng": -0.1456661,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
+    "id": "node/3907004621",
+    "lat": 51.5167465,
+    "lng": -0.1443123,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/3907040912",
+    "lat": 51.5138722,
+    "lng": -0.1699491,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/3912146282",
     "lat": 52.7525842,
     "lng": 0.398587,
@@ -16715,9 +14114,63 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/3970401889",
+    "lat": 51.5073449,
+    "lng": -0.1433175,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/3971293961",
+    "lat": 51.5075265,
+    "lng": -0.1424807,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/4002112063",
+    "lat": 51.5283911,
+    "lng": -0.1260742,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/4002112205",
+    "lat": 51.5280627,
+    "lng": -0.1270939,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/4131404289",
     "lat": 51.4170073,
     "lng": -0.7522149,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/4153886664",
+    "lat": 51.5131113,
+    "lng": -0.148365,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
@@ -16772,6 +14225,31 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/4237160391",
+    "lat": 51.5184404,
+    "lng": -0.1285659,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no",
+    "tags": {
+      "covered": "no",
+      "note": "On street, solo motorcycles only"
+    }
+  },
+  {
+    "id": "node/4240455542",
+    "lat": 51.5175985,
+    "lng": -0.1286057,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/4240853063",
     "lat": 52.6794109,
     "lng": 0.9432051,
@@ -16781,6 +14259,19 @@ const PARKING_DATA = [
     "fee": "no",
     "tags": {
       "covered": "no"
+    }
+  },
+  {
+    "id": "node/4249404262",
+    "lat": 51.5185866,
+    "lng": -0.1348045,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 9,
+    "fee": "no",
+    "tags": {
+      "covered": "no",
+      "note": "on street"
     }
   },
   {
@@ -16803,6 +14294,18 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
     "fee": "no"
+  },
+  {
+    "id": "node/4307486646",
+    "lat": 51.519391,
+    "lng": -0.1396487,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
   },
   {
     "id": "node/4314618871",
@@ -16850,6 +14353,18 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "node/4427248747",
+    "lat": 51.5124819,
+    "lng": -0.1214371,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/4465468596",
     "lat": 55.9472569,
     "lng": -3.1966322,
@@ -16880,12 +14395,30 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "node/4558469889",
+    "lat": 51.5378656,
+    "lng": -0.1391515,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "node/4598315726",
     "lat": 52.5871554,
     "lng": -2.1200813,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 4,
+    "fee": "no"
+  },
+  {
+    "id": "node/4598956433",
+    "lat": 51.5393247,
+    "lng": -0.1406286,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
     "fee": "no"
   },
   {
@@ -16949,6 +14482,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/4655387492",
+    "lat": 51.5120087,
+    "lng": -0.1193884,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/4727153247",
     "lat": 52.4830326,
     "lng": -1.9056084,
@@ -16995,6 +14540,18 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
     "fee": "no"
+  },
+  {
+    "id": "node/4841067224",
+    "lat": 51.5079681,
+    "lng": -0.1449927,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
   },
   {
     "id": "node/4850519844",
@@ -18242,9 +15799,27 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "node/5044093408",
+    "lat": 51.5392708,
+    "lng": -0.1520357,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "node/5064036821",
     "lat": 50.1140195,
     "lng": -5.4465142,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/5067193317",
+    "lat": 51.5392896,
+    "lng": -0.1541774,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
@@ -18255,7 +15830,7 @@ const PARKING_DATA = [
     "lat": 52.6523193,
     "lng": 1.2932814,
     "borough": "United Kingdom",
-    "street": "Solo Motorcycle Parking Bay",
+    "street": "Oak Grove Community Church",
     "capacity": 4,
     "fee": "no"
   },
@@ -18302,9 +15877,96 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/5138685169",
+    "lat": 51.4964225,
+    "lng": -0.1319948,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/5138685198",
+    "lat": 51.497521,
+    "lng": -0.1327281,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/5138687641",
+    "lat": 51.497538,
+    "lng": -0.13201,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/5138691389",
+    "lat": 51.4963165,
+    "lng": -0.1369967,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 30,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/5138691707",
+    "lat": 51.4967159,
+    "lng": -0.1383542,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/5146908026",
+    "lat": 51.5064463,
+    "lng": -0.1501968,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/5146908027",
+    "lat": 51.5063703,
+    "lng": -0.1506658,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "node/5156248769",
     "lat": 53.8018086,
     "lng": -1.5529483,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/5160943779",
+    "lat": 51.521607,
+    "lng": -0.0833595,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
@@ -18320,6 +15982,15 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "node/5200394264",
+    "lat": 51.5059217,
+    "lng": -0.1492155,
+    "borough": "United Kingdom",
+    "street": "Motocycle parking",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "node/5223993524",
     "lat": 52.1905101,
     "lng": 0.1356901,
@@ -18330,6 +16001,15 @@ const PARKING_DATA = [
     "tags": {
       "covered": "no"
     }
+  },
+  {
+    "id": "node/5254666397",
+    "lat": 51.5089392,
+    "lng": -0.1493185,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
   },
   {
     "id": "node/5262161097",
@@ -18371,6 +16051,36 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "node/5349848773",
+    "lat": 51.51742,
+    "lng": -0.1252464,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/5375732597",
+    "lat": 51.5201039,
+    "lng": -0.1434908,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/5378437715",
+    "lat": 51.5172282,
+    "lng": -0.1128914,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "node/5393403416",
     "lat": 51.0664541,
     "lng": -0.3187786,
@@ -18381,6 +16091,39 @@ const PARKING_DATA = [
     "tags": {
       "covered": "no"
     }
+  },
+  {
+    "id": "node/5424332085",
+    "lat": 51.5165255,
+    "lng": -0.0927346,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 14,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/5460630702",
+    "lat": 51.5462434,
+    "lng": -0.1318034,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 11,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/5483125475",
+    "lat": 51.5098423,
+    "lng": -0.1253511,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
   },
   {
     "id": "node/5492865472",
@@ -18544,6 +16287,18 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 4,
     "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/5649389688",
+    "lat": 51.5066702,
+    "lng": -0.1349716,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 74,
+    "fee": "yes",
     "tags": {
       "covered": "no"
     }
@@ -18924,6 +16679,18 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "node/5976707864",
+    "lat": 51.5194048,
+    "lng": -0.1079084,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/5980046668",
     "lat": 53.7988599,
     "lng": -1.5510385,
@@ -18931,6 +16698,18 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 12,
     "fee": "no"
+  },
+  {
+    "id": "node/5991176946",
+    "lat": 51.5210045,
+    "lng": -0.1420713,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
   },
   {
     "id": "node/5996078838",
@@ -18981,6 +16760,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/6161766771",
+    "lat": 51.5192527,
+    "lng": -0.1391194,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/6193804199",
     "lat": 52.3751135,
     "lng": -1.2638083,
@@ -18996,6 +16787,15 @@ const PARKING_DATA = [
     "id": "node/6202685691",
     "lat": 55.1998999,
     "lng": -6.250341,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/6250284705",
+    "lat": 51.5088421,
+    "lng": -0.1454134,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
@@ -19023,6 +16823,39 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/6311878823",
+    "lat": 51.5209918,
+    "lng": -0.1570762,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6312015489",
+    "lat": 51.525153,
+    "lng": -0.1635193,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6323052663",
+    "lat": 51.4093259,
+    "lng": -0.2324511,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "node/6373088760",
     "lat": 51.7722974,
     "lng": -0.2511276,
@@ -19030,6 +16863,18 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
     "fee": "no"
+  },
+  {
+    "id": "node/6384523735",
+    "lat": 51.5193792,
+    "lng": -0.1327142,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
   },
   {
     "id": "node/6447389196",
@@ -19071,6 +16916,183 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "node/6524235920",
+    "lat": 51.5081905,
+    "lng": -0.1304513,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "no"
+  },
+  {
+    "id": "node/6524252945",
+    "lat": 51.5184568,
+    "lng": -0.1374319,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6524302794",
+    "lat": 51.512319,
+    "lng": -0.1328292,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6524303291",
+    "lat": 51.5152102,
+    "lng": -0.1353659,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6524338469",
+    "lat": 51.5223517,
+    "lng": -0.1371994,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6524354168",
+    "lat": 51.5208341,
+    "lng": -0.1356505,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6524354172",
+    "lat": 51.5204521,
+    "lng": -0.1354389,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6524354174",
+    "lat": 51.5233472,
+    "lng": -0.1359544,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 16,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6524371764",
+    "lat": 51.5198213,
+    "lng": -0.1361908,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 11,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6524649805",
+    "lat": 51.5204375,
+    "lng": -0.1336248,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6524664766",
+    "lat": 51.5202998,
+    "lng": -0.1304979,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6524987944",
+    "lat": 51.5221178,
+    "lng": -0.1281867,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6524987945",
+    "lat": 51.5222448,
+    "lng": -0.1284391,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6525047405",
+    "lat": 51.5226259,
+    "lng": -0.1263354,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6525047407",
+    "lat": 51.520737,
+    "lng": -0.1258125,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/6525148788",
     "lat": 54.2342625,
     "lng": -1.3422806,
@@ -19095,6 +17117,63 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/6528435824",
+    "lat": 51.5170608,
+    "lng": -0.1531093,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 2,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6528571770",
+    "lat": 51.517945,
+    "lng": -0.1520853,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6528571771",
+    "lat": 51.5171535,
+    "lng": -0.1526218,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 1,
+    "fee": "no"
+  },
+  {
+    "id": "node/6528660992",
+    "lat": 51.5243278,
+    "lng": -0.1383756,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 15,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6528660995",
+    "lat": 51.5234427,
+    "lng": -0.1422812,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/6529099594",
     "lat": 51.4056687,
     "lng": -0.9801945,
@@ -19102,6 +17181,66 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
     "fee": "no"
+  },
+  {
+    "id": "node/6532446738",
+    "lat": 51.5087869,
+    "lng": -0.0138681,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6547635098",
+    "lat": 51.5093195,
+    "lng": -0.0016988,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6572562494",
+    "lat": 51.4986143,
+    "lng": -0.1763355,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 33,
+    "fee": "no",
+    "tags": {
+      "covered": "yes"
+    }
+  },
+  {
+    "id": "node/6585115570",
+    "lat": 51.5567471,
+    "lng": -0.1496955,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6638609814",
+    "lat": 51.5171554,
+    "lng": -0.1649041,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 9,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
   },
   {
     "id": "node/6666334232",
@@ -19140,6 +17279,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/6738357089",
+    "lat": 51.4980119,
+    "lng": -0.1765998,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/6744431195",
     "lat": 54.3404852,
     "lng": -2.7410991,
@@ -19161,6 +17312,27 @@ const PARKING_DATA = [
     "fee": "no",
     "tags": {
       "covered": "yes"
+    }
+  },
+  {
+    "id": "node/6779395691",
+    "lat": 51.5006666,
+    "lng": -0.1536235,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/6794179132",
+    "lat": 51.51005,
+    "lng": -0.1467735,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
     }
   },
   {
@@ -19200,6 +17372,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/6816967486",
+    "lat": 51.4988012,
+    "lng": -0.172064,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 18,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/6818300165",
     "lat": 54.0713801,
     "lng": -2.8663678,
@@ -19224,12 +17408,232 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/6831648487",
+    "lat": 51.4905191,
+    "lng": -0.1554063,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6877559409",
+    "lat": 51.4971348,
+    "lng": -0.1495533,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 40,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6877559418",
+    "lat": 51.4974742,
+    "lng": -0.1495954,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 15,
+    "fee": "no"
+  },
+  {
+    "id": "node/6877640744",
+    "lat": 51.5216383,
+    "lng": -0.1277362,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6898244685",
+    "lat": 51.4907186,
+    "lng": -0.1505866,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6898244690",
+    "lat": 51.495715,
+    "lng": -0.1265577,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 40,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6900063289",
+    "lat": 51.5121209,
+    "lng": -0.1416551,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/6900063296",
+    "lat": 51.5092231,
+    "lng": -0.1446233,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6900063302",
+    "lat": 51.5083111,
+    "lng": -0.1435189,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/6944022917",
     "lat": 56.3964664,
     "lng": -3.4323203,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 2,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6953509218",
+    "lat": 51.514543,
+    "lng": -0.1813241,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6957504432",
+    "lat": 51.5115857,
+    "lng": -0.1367506,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6957504435",
+    "lat": 51.5132971,
+    "lng": -0.1379475,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6957504436",
+    "lat": 51.5119276,
+    "lng": -0.1371017,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no"
+  },
+  {
+    "id": "node/6957535978",
+    "lat": 51.5186066,
+    "lng": -0.1329179,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 14,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6979180526",
+    "lat": 51.5176483,
+    "lng": -0.1341403,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "no",
+    "tags": {
+      "covered": "no",
+      "note": "position approximate"
+    }
+  },
+  {
+    "id": "node/6996410285",
+    "lat": 51.5134123,
+    "lng": -0.1295627,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6996410385",
+    "lat": 51.5148812,
+    "lng": -0.1324355,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 30,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6996410386",
+    "lat": 51.5154672,
+    "lng": -0.1328439,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 15,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/6997022987",
+    "lat": 51.5156963,
+    "lng": -0.1319879,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -19257,9 +17661,42 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/7098262887",
+    "lat": 51.5015827,
+    "lng": -0.1560266,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/7098271390",
+    "lat": 51.510042,
+    "lng": -0.1319981,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/7289143022",
     "lat": 50.9238994,
     "lng": -1.433618,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/7549531085",
+    "lat": 51.5048423,
+    "lng": -0.1724396,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 4,
@@ -19314,6 +17751,39 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "node/7577518585",
+    "lat": 51.4954572,
+    "lng": -0.1493742,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/7650201188",
+    "lat": 51.4997533,
+    "lng": -0.1778029,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/7653422486",
+    "lat": 51.5016314,
+    "lng": -0.1682942,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/7686201127",
     "lat": 54.1977012,
     "lng": -3.097171,
@@ -19338,9 +17808,30 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/7723684185",
+    "lat": 51.4987184,
+    "lng": -0.1785358,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "yes"
+    }
+  },
+  {
     "id": "node/7724406285",
     "lat": 51.201662,
     "lng": -3.46383,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/7727081485",
+    "lat": 51.511586,
+    "lng": -0.1210292,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
@@ -19431,6 +17922,69 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/7796549586",
+    "lat": 51.4945838,
+    "lng": -0.1473115,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/7796563285",
+    "lat": 51.4951021,
+    "lng": -0.1531944,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/7796563385",
+    "lat": 51.4947074,
+    "lng": -0.1526683,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/7799521355",
+    "lat": 51.5522117,
+    "lng": -0.1539265,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/7820270452",
+    "lat": 51.4077173,
+    "lng": -0.3048766,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/7823142885",
+    "lat": 51.4958648,
+    "lng": -0.155646,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "node/7826159384",
     "lat": 56.0410854,
     "lng": -3.3432287,
@@ -19455,6 +18009,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/7854413085",
+    "lat": 51.5188816,
+    "lng": -0.1313441,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 22,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/7920639827",
     "lat": 51.4580208,
     "lng": -0.9669066,
@@ -19467,12 +18033,33 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/7925499759",
+    "lat": 51.542135,
+    "lng": -0.1385519,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "node/7926455906",
     "lat": 54.5787751,
     "lng": -1.2315356,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 28,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/7977855722",
+    "lat": 51.5226249,
+    "lng": -0.1227219,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -19542,6 +18129,30 @@ const PARKING_DATA = [
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 1,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/8145826350",
+    "lat": 51.5064397,
+    "lng": -0.1402737,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/8145826358",
+    "lat": 51.5067405,
+    "lng": -0.1405091,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -19680,6 +18291,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/8592798266",
+    "lat": 51.5101329,
+    "lng": -0.1387862,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 9,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/8615842830",
     "lat": 50.8172131,
     "lng": -0.1153647,
@@ -19750,6 +18373,27 @@ const PARKING_DATA = [
     "tags": {
       "covered": "no"
     }
+  },
+  {
+    "id": "node/8651759317",
+    "lat": 51.5532941,
+    "lng": -0.1614218,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/8651760917",
+    "lat": 51.5494409,
+    "lng": -0.1612127,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
   },
   {
     "id": "node/8663876846",
@@ -19863,12 +18507,36 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "node/8880432579",
+    "lat": 51.4228298,
+    "lng": -0.1768858,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/8880537546",
     "lat": 50.8069598,
     "lng": -1.1889269,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 2,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/8927094718",
+    "lat": 51.5390329,
+    "lng": -0.0781477,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -20412,6 +19080,15 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/9135848932",
+    "lat": 51.5111318,
+    "lng": -0.0745861,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "node/9178534391",
     "lat": 50.7946194,
     "lng": -1.1175458,
@@ -20541,6 +19218,18 @@ const PARKING_DATA = [
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 7,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/9370489902",
+    "lat": 51.4619537,
+    "lng": -0.3044616,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -24152,6 +22841,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/9917787138",
+    "lat": 51.5235181,
+    "lng": -0.0807171,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/9951027722",
     "lat": 52.2818934,
     "lng": -1.5896739,
@@ -24308,6 +23009,18 @@ const PARKING_DATA = [
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/10075117055",
+    "lat": 51.5189018,
+    "lng": -0.0589125,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 18,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -24530,6 +23243,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/10599562140",
+    "lat": 51.510368,
+    "lng": -0.0139288,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/10618472919",
     "lat": 51.6363753,
     "lng": -2.3794593,
@@ -24564,19 +23289,6 @@ const PARKING_DATA = [
     "tags": {
       "covered": "yes",
       "note": "Motorcycles can park for free inside, to the left of the exit barrier in the multi-story carpark."
-    }
-  },
-  {
-    "id": "node/10750365412",
-    "lat": 52.6320594,
-    "lng": 1.2861173,
-    "borough": "United Kingdom",
-    "street": "Barn Road Car Park",
-    "capacity": 147,
-    "fee": "no",
-    "tags": {
-      "covered": "yes",
-      "note": "Shared with cars. Motorcycles free."
     }
   },
   {
@@ -24718,6 +23430,15 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/10996184296",
+    "lat": 51.5111935,
+    "lng": -0.1139591,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "node/11012635019",
     "lat": 50.8337923,
     "lng": -0.1278415,
@@ -24845,6 +23566,18 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
     "fee": "no"
+  },
+  {
+    "id": "node/11090072530",
+    "lat": 51.5055174,
+    "lng": -0.0214355,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
   },
   {
     "id": "node/11105736721",
@@ -25033,6 +23766,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/11433329760",
+    "lat": 51.5271612,
+    "lng": -0.0799237,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/11446488500",
     "lat": 52.9536686,
     "lng": -1.1873855,
@@ -25207,6 +23952,54 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/11703868469",
+    "lat": 51.5065487,
+    "lng": -0.1396971,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/11801780861",
+    "lat": 51.4281756,
+    "lng": -0.2628766,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/11801780862",
+    "lat": 51.4290735,
+    "lng": -0.2673199,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/11809988840",
+    "lat": 51.4294907,
+    "lng": -0.2673693,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/11810386620",
+    "lat": 51.4924194,
+    "lng": -0.2584119,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/11816369151",
     "lat": 50.7011823,
     "lng": -1.0994831,
@@ -25292,6 +24085,27 @@ const PARKING_DATA = [
     "tags": {
       "covered": "no"
     }
+  },
+  {
+    "id": "node/11893422928",
+    "lat": 51.5193569,
+    "lng": -0.0718046,
+    "borough": "United Kingdom",
+    "street": "Motorcycle parking",
+    "capacity": 5,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/11893512711",
+    "lat": 51.5175645,
+    "lng": -0.123129,
+    "borough": "United Kingdom",
+    "street": "Motorcycle parking",
+    "capacity": null,
+    "fee": "no"
   },
   {
     "id": "node/11908155804",
@@ -25474,6 +24288,18 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "node/12061610189",
+    "lat": 51.514752,
+    "lng": -0.0555355,
+    "borough": "United Kingdom",
+    "street": "Motorcycle parking",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/12063241609",
     "lat": 53.3979185,
     "lng": -2.3649316,
@@ -25598,6 +24424,15 @@ const PARKING_DATA = [
     "tags": {
       "covered": "yes"
     }
+  },
+  {
+    "id": "node/12160832110",
+    "lat": 51.490105,
+    "lng": -0.1306622,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
   },
   {
     "id": "node/12182324645",
@@ -25906,6 +24741,36 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/12674404599",
+    "lat": 51.5151176,
+    "lng": -0.1315829,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/12685335738",
+    "lat": 51.5231008,
+    "lng": -0.0430193,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/12724983574",
+    "lat": 51.5121848,
+    "lng": -0.1205879,
+    "borough": "United Kingdom",
+    "street": "Motorcycle parking",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "node/12726534880",
     "lat": 57.1355529,
     "lng": -2.0607315,
@@ -25999,6 +24864,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/12802947394",
+    "lat": 51.5869691,
+    "lng": -0.1168945,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "node/12809540672",
     "lat": 51.4589346,
     "lng": -0.9978846,
@@ -26053,6 +24930,15 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/12953496735",
+    "lat": 51.5217738,
+    "lng": -0.147266,
+    "borough": "United Kingdom",
+    "street": "Motorcycle parking",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "node/12953590878",
     "lat": 56.277712,
     "lng": -4.2834067,
@@ -26083,6 +24969,78 @@ const PARKING_DATA = [
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": 3,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/13009412950",
+    "lat": 51.5146114,
+    "lng": -0.1357887,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 13,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/13009465916",
+    "lat": 51.5139294,
+    "lng": -0.1352404,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/13013950217",
+    "lat": 51.5174947,
+    "lng": -0.1377802,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/13015737262",
+    "lat": 51.5099385,
+    "lng": -0.1439235,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 31,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/13015750902",
+    "lat": 51.5095138,
+    "lng": -0.144963,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/13015758710",
+    "lat": 51.5078378,
+    "lng": -0.1439884,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -26132,6 +25090,18 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
     "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/13033713454",
+    "lat": 51.6020604,
+    "lng": -0.2905029,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
     "tags": {
       "covered": "no"
     }
@@ -26527,6 +25497,615 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/13753566111",
+    "lat": 51.5191856,
+    "lng": -0.1391262,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/13753570702",
+    "lat": 51.5193495,
+    "lng": -0.139986,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/13753611888",
+    "lat": 51.5140756,
+    "lng": -0.0361832,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753611889",
+    "lat": 51.5264342,
+    "lng": -0.0367051,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 2,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753611890",
+    "lat": 51.5238959,
+    "lng": -0.0300771,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753611891",
+    "lat": 51.5283322,
+    "lng": -0.0236273,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753611892",
+    "lat": 51.5289437,
+    "lng": -0.0383305,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 2,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753611893",
+    "lat": 51.5340906,
+    "lng": -0.0373181,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753611894",
+    "lat": 51.5305376,
+    "lng": -0.0308342,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753611895",
+    "lat": 51.5324973,
+    "lng": -0.0237846,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753611896",
+    "lat": 51.5324973,
+    "lng": -0.0237846,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 3,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753611898",
+    "lat": 51.5398693,
+    "lng": -0.0284468,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753611899",
+    "lat": 51.5289827,
+    "lng": -0.0200884,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 3,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753611900",
+    "lat": 51.519524,
+    "lng": -0.0718037,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626676",
+    "lat": 51.5089529,
+    "lng": -0.0069093,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626677",
+    "lat": 51.4960637,
+    "lng": -0.0193831,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626678",
+    "lat": 51.4919155,
+    "lng": -0.0146706,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/13753626679",
+    "lat": 51.5097865,
+    "lng": 0.0003822,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626680",
+    "lat": 51.5091734,
+    "lng": -0.0192835,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626681",
+    "lat": 51.5091734,
+    "lng": -0.0192835,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626682",
+    "lat": 51.5114684,
+    "lng": -0.0549473,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626683",
+    "lat": 51.5069768,
+    "lng": -0.0551062,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626684",
+    "lat": 51.5112793,
+    "lng": -0.0535646,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626685",
+    "lat": 51.511534,
+    "lng": -0.0502561,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 1,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626686",
+    "lat": 51.5087377,
+    "lng": -0.0296368,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626687",
+    "lat": 51.5172777,
+    "lng": -0.0561904,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626688",
+    "lat": 51.5191508,
+    "lng": -0.0529296,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626689",
+    "lat": 51.5195186,
+    "lng": -0.0561457,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626690",
+    "lat": 51.5167828,
+    "lng": -0.0492451,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626691",
+    "lat": 51.5145863,
+    "lng": -0.0395496,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 2,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626692",
+    "lat": 51.5132018,
+    "lng": -0.0390601,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 2,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626693",
+    "lat": 51.5199938,
+    "lng": -0.0457984,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626694",
+    "lat": 51.5043575,
+    "lng": -0.0660561,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626695",
+    "lat": 51.5042403,
+    "lng": -0.0588388,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 2,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626696",
+    "lat": 51.5082369,
+    "lng": -0.0738871,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/13753626697",
+    "lat": 51.5139184,
+    "lng": -0.066646,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753626699",
+    "lat": 51.5133289,
+    "lng": -0.0702365,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/13753626700",
+    "lat": 51.5137388,
+    "lng": -0.0712051,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753628899",
+    "lat": 51.5238113,
+    "lng": -0.059244,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753628900",
+    "lat": 51.5265021,
+    "lng": -0.0616141,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656702",
+    "lat": 51.540831,
+    "lng": -0.0220502,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656703",
+    "lat": 51.5159662,
+    "lng": -0.0252362,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656704",
+    "lat": 51.5143674,
+    "lng": -0.0327828,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656705",
+    "lat": 51.5179682,
+    "lng": -0.0338923,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656801",
+    "lat": 51.5172226,
+    "lng": -0.0756688,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 13,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656802",
+    "lat": 51.519524,
+    "lng": -0.0718037,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656803",
+    "lat": 51.516779,
+    "lng": -0.0749112,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656804",
+    "lat": 51.5220477,
+    "lng": -0.0721857,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656806",
+    "lat": 51.5167074,
+    "lng": -0.074233,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 14,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656807",
+    "lat": 51.519524,
+    "lng": -0.0718037,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 14,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656808",
+    "lat": 51.5249062,
+    "lng": -0.0740275,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 9,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656809",
+    "lat": 51.5272998,
+    "lng": -0.0572328,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 3,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656810",
+    "lat": 51.5244487,
+    "lng": -0.0746327,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656811",
+    "lat": 51.5255896,
+    "lng": -0.0730421,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 3,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656813",
+    "lat": 51.5230999,
+    "lng": -0.0530175,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656814",
+    "lat": 51.5223052,
+    "lng": -0.0536888,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656815",
+    "lat": 51.5346995,
+    "lng": -0.0549678,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656816",
+    "lat": 51.5256283,
+    "lng": -0.0480393,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656817",
+    "lat": 51.5291322,
+    "lng": -0.0519024,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656901",
+    "lat": 51.5214383,
+    "lng": -0.0558757,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 7,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656902",
+    "lat": 51.5272998,
+    "lng": -0.0572328,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656903",
+    "lat": 51.5272998,
+    "lng": -0.0572328,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656904",
+    "lat": 51.5308431,
+    "lng": -0.0681383,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 3,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656905",
+    "lat": 51.5295862,
+    "lng": -0.0699499,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 6,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656906",
+    "lat": 51.5301382,
+    "lng": -0.0712604,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no"
+  },
+  {
+    "id": "node/13753656907",
+    "lat": 51.5288771,
+    "lng": -0.0701471,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no"
+  },
+  {
     "id": "node/13766307720",
     "lat": 51.4424589,
     "lng": -1.0619736,
@@ -26539,6 +26118,39 @@ const PARKING_DATA = [
     "id": "node/13799720702",
     "lat": 54.7783888,
     "lng": -1.5395035,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/13799723456",
+    "lat": 51.5196689,
+    "lng": -0.1396904,
+    "borough": "London",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/13894839341",
+    "lat": 51.5372906,
+    "lng": -0.1246411,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "node/13894839342",
+    "lat": 51.5390012,
+    "lng": -0.1264284,
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
@@ -26880,6 +26492,15 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "node/14076434269",
+    "lat": 51.5709319,
+    "lng": -0.0946104,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "node/14077257642",
     "lat": 53.6440503,
     "lng": -1.7851093,
@@ -26922,6 +26543,15 @@ const PARKING_DATA = [
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "node/14092836302",
+    "lat": 51.546546,
+    "lng": -0.1402195,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
     "fee": "no"
   },
   {
@@ -27358,6 +26988,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "node/14484300420",
+    "lat": 52.6178396,
+    "lng": 1.2178807,
+    "borough": "United Kingdom",
+    "street": "Motorcycle parking either side of the staff car park (Car Park E), with secured ring bars to chain motorcycles to.",
+    "capacity": 80,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "way/42056455",
     "lat": 53.9659539,
     "lng": -1.0836946,
@@ -27533,6 +27175,15 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "way/235066381",
+    "lat": 51.5367218,
+    "lng": -0.1316588,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "way/251030674",
     "lat": 53.3844768,
     "lng": -1.4671289,
@@ -27557,6 +27208,39 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "way/302690911",
+    "lat": 51.5134519,
+    "lng": -0.1436976,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "way/302690913",
+    "lat": 51.5134239,
+    "lng": -0.1437854,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "way/302690914",
+    "lat": 51.5133764,
+    "lng": -0.14404,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "yes"
+  },
+  {
     "id": "way/348779311",
     "lat": 51.1205374,
     "lng": -0.1892939,
@@ -27567,6 +27251,15 @@ const PARKING_DATA = [
     "tags": {
       "covered": "yes"
     }
+  },
+  {
+    "id": "way/350390834",
+    "lat": 51.5054977,
+    "lng": -0.1399949,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
   },
   {
     "id": "way/388455676",
@@ -27665,6 +27358,18 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "way/478686281",
+    "lat": 51.513936,
+    "lng": -0.1366038,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "way/484557937",
     "lat": 55.0174768,
     "lng": -1.423665,
@@ -27719,6 +27424,15 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "way/500205218",
+    "lat": 51.5373032,
+    "lng": -0.1267879,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "way/543024138",
     "lat": 52.2155538,
     "lng": 0.0228854,
@@ -27728,6 +27442,18 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "way/557159450",
+    "lat": 51.5216519,
+    "lng": -0.1277399,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 20,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "way/567356035",
     "lat": 51.1307331,
     "lng": -1.7965823,
@@ -27735,6 +27461,18 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
     "fee": "no"
+  },
+  {
+    "id": "way/569138297",
+    "lat": 51.519601,
+    "lng": -0.1072001,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
   },
   {
     "id": "way/570636431",
@@ -28076,6 +27814,15 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "way/814784267",
+    "lat": 51.512202,
+    "lng": -0.0990977,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "way/828855377",
     "lat": 52.5846643,
     "lng": -1.9795814,
@@ -28175,6 +27922,18 @@ const PARKING_DATA = [
     "borough": "United Kingdom",
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "way/855193687",
+    "lat": 51.5587916,
+    "lng": 0.2510783,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 10,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -28574,6 +28333,42 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "way/975299090",
+    "lat": 51.4658902,
+    "lng": 0.0269083,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "way/977455437",
+    "lat": 51.5003938,
+    "lng": 0.0067913,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "way/977457224",
+    "lat": 51.4989415,
+    "lng": 0.0064504,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "way/981866937",
     "lat": 51.3359586,
     "lng": -0.4204201,
@@ -28611,6 +28406,30 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
     "fee": "no"
+  },
+  {
+    "id": "way/996743269",
+    "lat": 51.5180803,
+    "lng": -0.1033423,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "way/999575387",
+    "lat": 51.5217914,
+    "lng": -0.1748404,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 16,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
   },
   {
     "id": "way/1007152381",
@@ -29846,6 +29665,18 @@ const PARKING_DATA = [
     "fee": "no"
   },
   {
+    "id": "way/1291595493",
+    "lat": 51.4670756,
+    "lng": 0.0070092,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "way/1296456148",
     "lat": 57.1429827,
     "lng": -2.0954432,
@@ -30572,6 +30403,27 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "way/1370044709",
+    "lat": 51.5230745,
+    "lng": -0.0422141,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
+    "id": "way/1370563476",
+    "lat": 51.3917318,
+    "lng": -0.307827,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 5,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
     "id": "way/1376707592",
     "lat": 52.5092836,
     "lng": -1.9750975,
@@ -30659,6 +30511,18 @@ const PARKING_DATA = [
     "borough": "United Kingdom",
     "street": "Duke Street (Zone Z)",
     "capacity": 4,
+    "fee": "no",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "way/1390661875",
+    "lat": 51.540402,
+    "lng": -0.2313628,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
     "fee": "no",
     "tags": {
       "covered": "no"
@@ -31259,6 +31123,15 @@ const PARKING_DATA = [
     }
   },
   {
+    "id": "way/1479459237",
+    "lat": 51.5141991,
+    "lng": -0.1329035,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": null,
+    "fee": "no"
+  },
+  {
     "id": "way/1480306599",
     "lat": 50.8529745,
     "lng": -0.1594929,
@@ -31266,6 +31139,30 @@ const PARKING_DATA = [
     "street": "Solo Motorcycle Parking Bay",
     "capacity": null,
     "fee": "no"
+  },
+  {
+    "id": "way/1481266566",
+    "lat": 51.5127896,
+    "lng": -0.1550048,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 8,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
+  },
+  {
+    "id": "way/1481266570",
+    "lat": 51.5126964,
+    "lng": -0.1551262,
+    "borough": "United Kingdom",
+    "street": "Solo Motorcycle Parking Bay",
+    "capacity": 12,
+    "fee": "yes",
+    "tags": {
+      "covered": "no"
+    }
   },
   {
     "id": "way/1485140433",
